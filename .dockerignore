@@ -1,0 +1,23 @@
+# Secrets: keys reach the container through docker-compose env_file only
+.env
+.env.*
+!.env.example
+
+# Not part of the app
+PROJECT_HANDOFF.md
+reference_projects/
+Reference Projects/
+.git/
+.github/
+.venv/
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/
+*.pyc
+logs/
+docs/
+tests/
+
+# Built at start-up inside the container
+data/*.db
+data/chroma/

@@ -1,0 +1,60 @@
+# Medical KB topics (IMPLEMENTATION_PLAN.md §2.1). One KB entry is generated per topic.
+# specialty_ids must exist in data/hospital/hospital_group.json.
+# urgency_hint: routine | soon | emergency. notes: extra guidance passed to the writer.
+topics:
+  - {id: headache_fever, title_en: "Headache with fever", specialty_ids: [IM, NEURO]}
+  - {id: tension_headache, title_en: "Tension headache", specialty_ids: [NEURO]}
+  - {id: migraine, title_en: "Migraine", specialty_ids: [NEURO]}
+  - {id: common_cold, title_en: "Common cold", specialty_ids: [IM, ENT]}
+  - {id: influenza, title_en: "Influenza (flu)", specialty_ids: [IM],
+     notes: "Cover contagiousness and typical duration; people ask follow-ups about these."}
+  - {id: sore_throat_tonsillitis, title_en: "Sore throat and tonsillitis", specialty_ids: [ENT]}
+  - {id: sinusitis, title_en: "Sinusitis", specialty_ids: [ENT]}
+  - {id: ear_pain, title_en: "Ear pain", specialty_ids: [ENT]}
+  - {id: persistent_cough, title_en: "Persistent cough", specialty_ids: [PULM, ENT]}
+  - {id: asthma_symptoms, title_en: "Asthma symptoms", specialty_ids: [PULM]}
+  - {id: mild_shortness_of_breath, title_en: "Mild shortness of breath", specialty_ids: [PULM, CARD],
+     urgency_hint: soon}
+  - {id: chest_pain, title_en: "Chest pain", specialty_ids: [CARD], urgency_hint: emergency,
+     notes: "Chest pain can be a heart attack. Lead with when to call emergency services; include pain on exertion such as climbing stairs."}
+  - {id: palpitations, title_en: "Palpitations", specialty_ids: [CARD]}
+  - {id: high_blood_pressure, title_en: "High blood pressure", specialty_ids: [CARD, IM]}
+  - {id: dizziness_vertigo, title_en: "Dizziness and vertigo", specialty_ids: [NEURO, ENT]}
+  - {id: numbness_tingling, title_en: "Numbness and tingling", specialty_ids: [NEURO],
+     urgency_hint: soon, notes: "Sudden one-sided numbness or weakness is a stroke sign."}
+  - {id: low_back_pain, title_en: "Low back pain", specialty_ids: [ORTHO]}
+  - {id: neck_pain, title_en: "Neck pain", specialty_ids: [ORTHO]}
+  - {id: knee_joint_pain, title_en: "Knee and joint pain", specialty_ids: [ORTHO]}
+  - {id: sprains_strains, title_en: "Sprains and strains", specialty_ids: [ORTHO]}
+  - {id: suspected_fracture, title_en: "Suspected bone fracture or broken limb", specialty_ids: [ORTHO],
+     urgency_hint: soon}
+  - {id: acne, title_en: "Acne", specialty_ids: [DERM]}
+  - {id: eczema, title_en: "Eczema", specialty_ids: [DERM]}
+  - {id: skin_rash_allergy, title_en: "Skin rash and skin allergy", specialty_ids: [DERM],
+     notes: "Throat or face swelling with difficulty breathing is an emergency (anaphylaxis)."}
+  - {id: hair_loss, title_en: "Hair loss", specialty_ids: [DERM]}
+  - {id: stomach_pain_gastritis, title_en: "Stomach pain and gastritis", specialty_ids: [GI]}
+  - {id: heartburn_reflux, title_en: "Heartburn and acid reflux", specialty_ids: [GI]}
+  - {id: diarrhea, title_en: "Diarrhea", specialty_ids: [GI, IM]}
+  - {id: constipation, title_en: "Constipation", specialty_ids: [GI]}
+  - {id: nausea_vomiting, title_en: "Nausea and vomiting", specialty_ids: [GI, IM]}
+  - {id: food_poisoning, title_en: "Food poisoning", specialty_ids: [GI, IM]}
+  - {id: urinary_burning, title_en: "Burning during urination", specialty_ids: [URO, IM]}
+  - {id: kidney_stone_pain, title_en: "Kidney stone pain", specialty_ids: [URO], urgency_hint: soon}
+  - {id: red_eye, title_en: "Red eye", specialty_ids: [OPH]}
+  - {id: blurred_vision, title_en: "Blurred vision", specialty_ids: [OPH], urgency_hint: soon,
+     notes: "Sudden vision loss is an emergency."}
+  - {id: child_fever, title_en: "Fever in children", specialty_ids: [PED], urgency_hint: soon,
+     notes: "Include infant-specific red flags (very young babies with fever need urgent care)."}
+  - {id: child_cough_cold, title_en: "Cough and cold in children", specialty_ids: [PED]}
+  - {id: child_diarrhea, title_en: "Diarrhea in children", specialty_ids: [PED],
+     notes: "Emphasise signs of dehydration in children."}
+  - {id: diabetes_symptoms, title_en: "Symptoms of diabetes", specialty_ids: [ENDO]}
+  - {id: thyroid_symptoms, title_en: "Thyroid problems", specialty_ids: [ENDO]}
+  - {id: fatigue_tiredness, title_en: "Fatigue and tiredness", specialty_ids: [IM, ENDO]}
+  - {id: anxiety, title_en: "Anxiety", specialty_ids: [PSY]}
+  - {id: insomnia, title_en: "Insomnia", specialty_ids: [PSY]}
+  - {id: low_mood, title_en: "Low mood and depression", specialty_ids: [PSY],
+     notes: "Thoughts of self-harm or suicide are a red flag: urge immediate help from emergency services or someone they trust."}
+  - {id: menstrual_pain, title_en: "Menstrual pain", specialty_ids: [OBGYN]}
+  - {id: pregnancy_nausea, title_en: "Nausea in pregnancy", specialty_ids: [OBGYN]}

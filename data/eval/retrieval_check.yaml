@@ -1,0 +1,314 @@
+# Retrieval check set: patient-style queries with the KB entry that should be retrieved.
+# `query` is what the patient types. `query_msa` and `query_en` are the standalone
+# rewrites the router produces (rule 5 in app/prompts/router.md), written here by hand so
+# the check runs without any LLM call. Scored by scripts/eval_retrieval.py.
+
+queries:
+  # --- Arabic: MSA ---------------------------------------------------------------------
+  - id: ar01
+    lang: ar
+    dialect: msa
+    query: "أعاني من صداع وحرارة منذ يومين"
+    query_msa: "أعاني من صداع وحرارة منذ يومين، ما السبب وماذا أفعل؟"
+    query_en: "I have had a headache and fever for two days, what could it be and what should I do?"
+    expected: headache_fever
+  - id: ar02
+    lang: ar
+    dialect: msa
+    query: "صداع وحرارة"
+    query_msa: "أعاني من صداع وحرارة، ما السبب وماذا أفعل؟"
+    query_en: "I have a headache and fever, what could it be and what should I do?"
+    expected: headache_fever
+  - id: ar03
+    lang: ar
+    dialect: msa
+    query: "أشعر بحرقان عند التبول ورغبة متكررة في دخول الحمام"
+    query_msa: "أشعر بحرقان عند التبول ورغبة متكررة في التبول، ما السبب؟"
+    query_en: "I feel burning when I urinate and need to urinate often, what could it be?"
+    expected: urinary_burning
+  - id: ar04
+    lang: ar
+    dialect: msa
+    query: "أعاني من الإمساك منذ أسبوع"
+    query_msa: "أعاني من الإمساك منذ أسبوع، ماذا أفعل؟"
+    query_en: "I have been constipated for a week, what should I do?"
+    expected: constipation
+  - id: ar05
+    lang: ar
+    dialect: msa
+    query: "قلبي يخفق بسرعة فجأة وأشعر برفرفة في صدري"
+    query_msa: "قلبي يخفق بسرعة فجأة وأشعر برفرفة في صدري، هل هذا خطير؟"
+    query_en: "My heart suddenly beats fast and I feel fluttering in my chest, is it serious?"
+    expected: palpitations
+  - id: ar06
+    lang: ar
+    dialect: msa
+    query: "الدورة الشهرية تسبب لي ألمًا شديدًا في أسفل البطن"
+    query_msa: "الدورة الشهرية تسبب لي ألمًا شديدًا في أسفل البطن، ماذا أفعل؟"
+    query_en: "My period causes severe pain in my lower abdomen, what can I do?"
+    expected: menstrual_pain
+  - id: ar07
+    lang: ar
+    dialect: msa
+    query: "أنا حامل وأشعر بالغثيان كل صباح"
+    query_msa: "أنا حامل وأشعر بالغثيان كل صباح، ماذا أفعل؟"
+    query_en: "I am pregnant and feel nauseous every morning, what should I do?"
+    expected: pregnancy_nausea
+
+  # --- Arabic: Egyptian ----------------------------------------------------------------
+  - id: ar08
+    lang: ar
+    dialect: egyptian
+    query: "عندي كحة ناشفة بقالها تلات أسابيع"
+    query_msa: "أعاني من سعال جاف منذ ثلاثة أسابيع، ما السبب؟"
+    query_en: "I have had a dry cough for three weeks, what could be the cause?"
+    expected: persistent_cough
+  - id: ar09
+    lang: ar
+    dialect: egyptian
+    query: "ظهري واجعني من تحت من ساعة ما شلت حاجة تقيلة"
+    query_msa: "أشعر بألم في أسفل ظهري منذ أن حملت شيئًا ثقيلًا، ماذا أفعل؟"
+    query_en: "My lower back hurts since I lifted something heavy, what should I do?"
+    expected: low_back_pain
+  - id: ar10
+    lang: ar
+    dialect: egyptian
+    query: "عيني حمرا وفيها إفرازات من الصبح"
+    query_msa: "عيني حمراء وفيها إفرازات منذ الصباح، ما السبب؟"
+    query_en: "My eye has been red with discharge since the morning, what could it be?"
+    expected: red_eye
+  - id: ar11
+    lang: ar
+    dialect: egyptian
+    query: "أكلت من مطعم امبارح وبعدها ترجيع وإسهال"
+    query_msa: "أكلت من مطعم أمس وبعدها أصابني قيء وإسهال، ماذا أفعل؟"
+    query_en: "I ate at a restaurant yesterday and then started vomiting and having diarrhea, what should I do?"
+    expected: food_poisoning
+  - id: ar12
+    lang: ar
+    dialect: egyptian
+    query: "مش عارف أنام بالليل وبصحى كتير"
+    query_msa: "لا أستطيع النوم ليلًا وأستيقظ كثيرًا، ماذا أفعل؟"
+    query_en: "I can't sleep at night and keep waking up, what can I do?"
+    expected: insomnia
+  - id: ar13
+    lang: ar
+    dialect: egyptian
+    query: "شعري بيقع كتير الفترة دي"
+    query_msa: "شعري يتساقط كثيرًا في هذه الفترة، ما السبب؟"
+    query_en: "My hair has been falling out a lot lately, what could be the cause?"
+    expected: hair_loss
+  - id: ar14
+    lang: ar
+    dialect: egyptian
+    query: "عندي حبوب في وشي ورؤوس سودا"
+    query_msa: "لدي حبوب في وجهي ورؤوس سوداء، كيف أتخلص منها؟"
+    query_en: "I have pimples and blackheads on my face, how can I get rid of them?"
+    expected: acne
+
+  # --- Arabic: Gulf --------------------------------------------------------------------
+  - id: ar15
+    lang: ar
+    dialect: gulf
+    query: "ولدي حرارته مرتفعة من أمس وما ياكل"
+    query_msa: "ابني حرارته مرتفعة منذ أمس ولا يأكل، ماذا أفعل؟"
+    query_en: "My son has had a high fever since yesterday and is not eating, what should I do?"
+    expected: child_fever
+  - id: ar16
+    lang: ar
+    dialect: gulf
+    query: "أحس بدوخة والدنيا تدور فيني إذا قمت"
+    query_msa: "أشعر بدوخة وكأن ما حولي يدور عندما أقف، ما السبب؟"
+    query_en: "I feel dizzy and the room spins when I stand up, what could it be?"
+    expected: dizziness_vertigo
+  - id: ar17
+    lang: ar
+    dialect: gulf
+    query: "ضغطي مرتفع وايد وأبي أعرف وش أسوي"
+    query_msa: "ضغط دمي مرتفع جدًا، ماذا أفعل؟"
+    query_en: "My blood pressure is very high, what should I do?"
+    expected: high_blood_pressure
+  - id: ar18
+    lang: ar
+    dialect: gulf
+    query: "أحس بقلق وتوتر طول الوقت وما أقدر أرتاح"
+    query_msa: "أشعر بالقلق والتوتر طوال الوقت ولا أستطيع الاسترخاء، ماذا أفعل؟"
+    query_en: "I feel anxious and tense all the time and can't relax, what can I do?"
+    expected: anxiety
+  - id: ar19
+    lang: ar
+    dialect: gulf
+    query: "ركبتي تعورني إذا طلعت الدرج"
+    query_msa: "تؤلمني ركبتي عندما أصعد الدرج، ما السبب؟"
+    query_en: "My knee hurts when I climb stairs, what could be the cause?"
+    expected: knee_joint_pain
+  - id: ar20
+    lang: ar
+    dialect: gulf
+    query: "دايم عطشان وأروح الحمام وايد"
+    query_msa: "أشعر بالعطش دائمًا وأتبول كثيرًا، ما السبب؟"
+    query_en: "I am always thirsty and urinate a lot, what could be the cause?"
+    expected: diabetes_symptoms
+
+  # --- English -------------------------------------------------------------------------
+  - id: en01
+    lang: en
+    query: "I have had a headache and fever for two days"
+    query_msa: "أعاني من صداع وحرارة منذ يومين، ما السبب وماذا أفعل؟"
+    query_en: "I have had a headache and fever for two days, what could it be and what should I do?"
+    expected: headache_fever
+  - id: en02
+    lang: en
+    query: "my chest hurts when I climb stairs"
+    query_msa: "يؤلمني صدري عندما أصعد الدرج، ما السبب؟"
+    query_en: "My chest hurts when I climb stairs, what could be the cause?"
+    expected: chest_pain
+  - id: en03
+    lang: en
+    query: "runny nose, sneezing and a scratchy throat"
+    query_msa: "أعاني من سيلان الأنف والعطاس وخشونة في الحلق، ماذا أفعل؟"
+    query_en: "I have a runny nose, sneezing and a scratchy throat, what should I do?"
+    expected: common_cold
+  - id: en04
+    lang: en
+    query: "it hurts a lot to swallow and my tonsils are swollen"
+    query_msa: "أشعر بألم شديد عند البلع ولوزتاي متورمتان، ما السبب؟"
+    query_en: "It hurts a lot to swallow and my tonsils are swollen, what could it be?"
+    expected: sore_throat_tonsillitis
+  - id: en05
+    lang: en
+    query: "pressure around my eyes and forehead with a blocked nose for ten days"
+    query_msa: "أشعر بضغط حول عيني وجبهتي مع انسداد في الأنف منذ عشرة أيام، ما السبب؟"
+    query_en: "I have pressure around my eyes and forehead with a blocked nose for ten days, what could it be?"
+    expected: sinusitis
+  - id: en06
+    lang: en
+    query: "sharp pain in my ear since yesterday"
+    query_msa: "أشعر بألم حاد في أذني منذ أمس، ماذا أفعل؟"
+    query_en: "I have had a sharp pain in my ear since yesterday, what should I do?"
+    expected: ear_pain
+  - id: en07
+    lang: en
+    query: "I get wheezy and my chest feels tight at night"
+    query_msa: "أعاني من صفير في الصدر وضيق فيه ليلًا، ما السبب؟"
+    query_en: "I get wheezing and chest tightness at night, what could be the cause?"
+    expected: asthma_symptoms
+  - id: en08
+    lang: en
+    query: "pins and needles in my hands"
+    query_msa: "أشعر بوخز وتنميل في يدي، ما السبب؟"
+    query_en: "I feel pins and needles in my hands, what could be the cause?"
+    expected: numbness_tingling
+  - id: en09
+    lang: en
+    query: "stiff neck from sitting at the computer all day"
+    query_msa: "أعاني من تيبس في الرقبة بسبب الجلوس أمام الحاسوب طوال اليوم، ماذا أفعل؟"
+    query_en: "I have a stiff neck from sitting at the computer all day, what should I do?"
+    expected: neck_pain
+  - id: en10
+    lang: en
+    query: "I twisted my ankle playing football and it's swollen"
+    query_msa: "التوى كاحلي أثناء لعب كرة القدم وهو متورم، ماذا أفعل؟"
+    query_en: "I twisted my ankle playing football and it is swollen, what should I do?"
+    expected: sprains_strains
+  - id: en11
+    lang: en
+    query: "itchy dry patches of skin on my elbows"
+    query_msa: "لدي بقع جافة ومثيرة للحكة على جلد مرفقي، ما السبب؟"
+    query_en: "I have itchy dry patches of skin on my elbows, what could it be?"
+    expected: eczema
+  - id: en12
+    lang: en
+    query: "itchy red rash after using a new soap"
+    query_msa: "ظهر لدي طفح أحمر مثير للحكة بعد استخدام صابون جديد، ماذا أفعل؟"
+    query_en: "I have an itchy red rash after using a new soap, what should I do?"
+    expected: skin_rash_allergy
+  - id: en13
+    lang: en
+    query: "burning in my chest after meals and when I lie down"
+    query_msa: "أشعر بحرقة في صدري بعد الوجبات وعند الاستلقاء، ما السبب؟"
+    query_en: "I feel burning in my chest after meals and when I lie down, what could be the cause?"
+    expected: heartburn_reflux
+  - id: en14
+    lang: en
+    query: "I keep feeling sick and threw up twice today"
+    query_msa: "أشعر بالغثيان باستمرار وتقيأت مرتين اليوم، ماذا أفعل؟"
+    query_en: "I keep feeling nauseous and vomited twice today, what should I do?"
+    expected: nausea_vomiting
+  - id: en15
+    lang: en
+    query: "severe pain in my side that comes in waves and goes down to my groin"
+    query_msa: "أشعر بألم شديد في جانبي يأتي على شكل موجات وينتقل إلى أسفل البطن، ما السبب؟"
+    query_en: "I have severe pain in my side that comes in waves and spreads to my groin, what could it be?"
+    expected: kidney_stone_pain
+  - id: en16
+    lang: en
+    query: "my vision has gone blurry when I read"
+    query_msa: "أصبحت رؤيتي مشوشة عند القراءة، ما السبب؟"
+    query_en: "My vision has become blurry when I read, what could be the cause?"
+    expected: blurred_vision
+  - id: en17
+    lang: en
+    query: "my toddler has a cough and a runny nose"
+    query_msa: "طفلي الصغير يعاني من سعال وسيلان في الأنف، ماذا أفعل؟"
+    query_en: "My toddler has a cough and a runny nose, what should I do?"
+    expected: child_cough_cold
+  - id: en18
+    lang: en
+    query: "my baby has watery diarrhea"
+    query_msa: "طفلي الرضيع يعاني من إسهال مائي، ماذا أفعل؟"
+    query_en: "My baby has watery diarrhea, what should I do?"
+    expected: child_diarrhea
+  - id: en19
+    lang: en
+    query: "I feel down and have lost interest in everything"
+    query_msa: "أشعر بالحزن وفقدت الاهتمام بكل شيء، ماذا أفعل؟"
+    query_en: "I feel down and have lost interest in everything, what should I do?"
+    expected: low_mood
+  - id: en20
+    lang: en
+    query: "I feel tired all the time even after a full night's sleep"
+    query_msa: "أشعر بالتعب طوال الوقت حتى بعد نوم ليلة كاملة، ما السبب؟"
+    query_en: "I feel tired all the time even after a full night's sleep, what could be the cause?"
+    expected: fatigue_tiredness
+
+  # --- Not in the KB: retrieval should find nothing above RETRIEVAL_MIN_SCORE ------------
+  - id: out01
+    lang: en
+    query: "I have a bad toothache and my gum is swollen"
+    query_msa: "أعاني من ألم شديد في أسناني وتورم في اللثة، ماذا أفعل؟"
+    query_en: "I have a bad toothache and a swollen gum, what should I do?"
+    expected: null
+  - id: out02
+    lang: en
+    query: "how long does a broken arm take to heal in a cast?"
+    query_msa: "كم يستغرق التئام كسر الذراع في الجبيرة؟"
+    query_en: "How long does a broken arm take to heal in a cast?"
+    expected: null
+  - id: out03
+    lang: en
+    query: "is it safe to get a tattoo while breastfeeding?"
+    query_msa: "هل من الآمن عمل وشم أثناء الرضاعة الطبيعية؟"
+    query_en: "Is it safe to get a tattoo while breastfeeding?"
+    expected: null
+  - id: out04
+    lang: ar
+    dialect: egyptian
+    query: "عندي بواسير وبتوجعني جامد"
+    query_msa: "أعاني من البواسير وتؤلمني بشدة، ماذا أفعل؟"
+    query_en: "I have hemorrhoids and they hurt a lot, what should I do?"
+    expected: null
+  - id: out05
+    lang: ar
+    dialect: gulf
+    query: "أبي أعرف عن عملية تكميم المعدة"
+    query_msa: "أريد أن أعرف عن عملية تكميم المعدة"
+    query_en: "I want to know about sleeve gastrectomy surgery"
+    expected: null
+  - id: out06
+    lang: ar
+    dialect: msa
+    query: "ما هي أعراض نقص فيتامين ب12؟"
+    query_msa: "ما هي أعراض نقص فيتامين ب12؟"
+    query_en: "What are the symptoms of vitamin B12 deficiency?"
+    expected: null

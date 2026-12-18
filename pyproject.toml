@@ -1,0 +1,52 @@
+[project]
+name = "dms-medical-chatbot"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.168.0",
+    "groq>=1.7.0",
+    "httpx>=0.29.0",
+    "openai>=3.68.0",
+    "pydantic>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "python-multipart>=0.0.34",
+    "pyyaml>=6.0.4",
+    "rapidfuzz>=3.14.7",
+    "sentence-transformers>=6.3.0",
+    "sqlalchemy>=2.1.10",
+    "torch>=2.15.0",
+    "uvicorn[standard]>=0.56.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.7",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+extend-exclude = ["reference_projects"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
+
+# Linux (the Docker image) installs the CPU-only PyTorch build instead of the CUDA one
+# (several GB smaller). Windows and macOS wheels on PyPI are CPU builds already.
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

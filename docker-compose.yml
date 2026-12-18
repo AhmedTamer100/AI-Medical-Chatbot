@@ -1,0 +1,17 @@
+services:
+  app:
+    build: .
+    image: dms-medical-assistant
+    ports:
+      - "8000:8000"
+    # Runtime API keys & model settings (copy .env.example -> .env and fill in your keys).
+    # .env is never baked into the image.
+    env_file: .env
+    volumes:
+      - ./data:/app/data   # hospital JSON, medical KB, SQLite DB, and Chroma vector index
+      - ./logs:/app/logs   # structured JSONL audit log
+      - hf-cache:/models   # cached BGE-M3 embedding model (persists across rebuilds)
+    restart: unless-stopped
+
+volumes:
+  hf-cache:

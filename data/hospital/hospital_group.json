@@ -1,0 +1,1711 @@
+{
+  "hospital": {
+    "id": "DMS",
+    "name_en": "DMS Medical Group",
+    "name_ar": "مجموعة دي ام اس"
+  },
+  "branches": [
+    {
+      "id": "CAI",
+      "name_en": "DMS Medical Group - Cairo Branch",
+      "name_ar": "مجموعة دي ام اس - فرع القاهرة",
+      "city_en": "Cairo",
+      "city_ar": "القاهرة",
+      "country_en": "Egypt",
+      "country_ar": "مصر",
+      "address_en": "24 Abbas El-Akkad Street, Nasr City, Cairo",
+      "address_ar": "24 شارع عباس العقاد، مدينة نصر، القاهرة",
+      "phone": "+20 2 2345 6789",
+      "emergency_number": "123",
+      "working_hours_en": "Saturday to Thursday, 9:00 AM - 10:00 PM",
+      "working_hours_ar": "من السبت إلى الخميس، 9:00 صباحًا - 10:00 مساءً"
+    },
+    {
+      "id": "ALX",
+      "name_en": "DMS Medical Group - Alexandria Branch",
+      "name_ar": "مجموعة دي ام اس - فرع الإسكندرية",
+      "city_en": "Alexandria",
+      "city_ar": "الإسكندرية",
+      "country_en": "Egypt",
+      "country_ar": "مصر",
+      "address_en": "112 El-Horreya Road, Sidi Gaber, Alexandria",
+      "address_ar": "112 طريق الحرية، سيدي جابر، الإسكندرية",
+      "phone": "+20 3 425 6789",
+      "emergency_number": "123",
+      "working_hours_en": "Saturday to Thursday, 9:00 AM - 10:00 PM",
+      "working_hours_ar": "من السبت إلى الخميس، 9:00 صباحًا - 10:00 مساءً"
+    },
+    {
+      "id": "GIZ",
+      "name_en": "DMS Medical Group - Giza Branch",
+      "name_ar": "مجموعة دي ام اس - فرع الجيزة",
+      "city_en": "Giza",
+      "city_ar": "الجيزة",
+      "country_en": "Egypt",
+      "country_ar": "مصر",
+      "address_en": "45 Gameat El-Dewal El-Arabeya Street, Mohandessin, Giza",
+      "address_ar": "45 شارع جامعة الدول العربية، المهندسين، الجيزة",
+      "phone": "+20 2 3761 2345",
+      "emergency_number": "123",
+      "working_hours_en": "Saturday to Thursday, 9:00 AM - 10:00 PM",
+      "working_hours_ar": "من السبت إلى الخميس، 9:00 صباحًا - 10:00 مساءً"
+    },
+    {
+      "id": "RUH",
+      "name_en": "DMS Medical Group - Riyadh Branch",
+      "name_ar": "مجموعة دي ام اس - فرع الرياض",
+      "city_en": "Riyadh",
+      "city_ar": "الرياض",
+      "country_en": "Saudi Arabia",
+      "country_ar": "المملكة العربية السعودية",
+      "address_en": "King Fahd Road, Al Olaya District, Riyadh",
+      "address_ar": "طريق الملك فهد، حي العليا، الرياض",
+      "phone": "+966 11 456 7890",
+      "emergency_number": "997",
+      "working_hours_en": "Sunday to Thursday, 8:00 AM - 10:00 PM; Saturday, 9:00 AM - 5:00 PM",
+      "working_hours_ar": "من الأحد إلى الخميس، 8:00 صباحًا - 10:00 مساءً؛ السبت، 9:00 صباحًا - 5:00 مساءً"
+    },
+    {
+      "id": "JED",
+      "name_en": "DMS Medical Group - Jeddah Branch",
+      "name_ar": "مجموعة دي ام اس - فرع جدة",
+      "city_en": "Jeddah",
+      "city_ar": "جدة",
+      "country_en": "Saudi Arabia",
+      "country_ar": "المملكة العربية السعودية",
+      "address_en": "Prince Sultan Street, Al Rawdah District, Jeddah",
+      "address_ar": "شارع الأمير سلطان، حي الروضة، جدة",
+      "phone": "+966 12 654 3210",
+      "emergency_number": "997",
+      "working_hours_en": "Sunday to Thursday, 8:00 AM - 10:00 PM; Saturday, 9:00 AM - 5:00 PM",
+      "working_hours_ar": "من الأحد إلى الخميس، 8:00 صباحًا - 10:00 مساءً؛ السبت، 9:00 صباحًا - 5:00 مساءً"
+    },
+    {
+      "id": "DXB",
+      "name_en": "DMS Medical Group - Dubai Branch",
+      "name_ar": "مجموعة دي ام اس - فرع دبي",
+      "city_en": "Dubai",
+      "city_ar": "دبي",
+      "country_en": "United Arab Emirates",
+      "country_ar": "الإمارات العربية المتحدة",
+      "address_en": "Al Wasl Road, Jumeirah, Dubai",
+      "address_ar": "شارع الوصل، جميرا، دبي",
+      "phone": "+971 4 345 6789",
+      "emergency_number": "998",
+      "working_hours_en": "Monday to Saturday, 8:00 AM - 9:00 PM",
+      "working_hours_ar": "من الاثنين إلى السبت، 8:00 صباحًا - 9:00 مساءً"
+    }
+  ],
+  "specialties": [
+    {
+      "id": "IM",
+      "name_en": "Internal Medicine",
+      "name_ar": "الباطنة",
+      "aliases_en": [
+        "internal medicine",
+        "internist",
+        "general medicine",
+        "general physician",
+        "family doctor",
+        "gp"
+      ],
+      "aliases_ar": [
+        "باطنة",
+        "باطنية",
+        "الطب الباطني",
+        "طب باطني",
+        "طبيب عام",
+        "ممارس عام"
+      ]
+    },
+    {
+      "id": "CARD",
+      "name_en": "Cardiology",
+      "name_ar": "أمراض القلب",
+      "aliases_en": [
+        "cardiology",
+        "cardiologist",
+        "heart doctor",
+        "heart",
+        "cardiac"
+      ],
+      "aliases_ar": [
+        "قلب",
+        "القلب",
+        "أمراض القلب",
+        "باطنة قلب",
+        "طبيب قلب",
+        "قلب وأوعية دموية"
+      ]
+    },
+    {
+      "id": "NEURO",
+      "name_en": "Neurology",
+      "name_ar": "الأمراض العصبية",
+      "aliases_en": [
+        "neurology",
+        "neurologist",
+        "brain and nerves",
+        "nerves",
+        "nerve doctor"
+      ],
+      "aliases_ar": [
+        "أعصاب",
+        "مخ وأعصاب",
+        "المخ والأعصاب",
+        "الأمراض العصبية",
+        "طبيب أعصاب"
+      ]
+    },
+    {
+      "id": "ORTHO",
+      "name_en": "Orthopedics",
+      "name_ar": "جراحة العظام",
+      "aliases_en": [
+        "orthopedics",
+        "orthopaedics",
+        "orthopedic",
+        "orthopedist",
+        "bones",
+        "bone doctor",
+        "joints"
+      ],
+      "aliases_ar": [
+        "عظام",
+        "العظام",
+        "جراحة العظام",
+        "طبيب عظام",
+        "مفاصل"
+      ]
+    },
+    {
+      "id": "DERM",
+      "name_en": "Dermatology",
+      "name_ar": "الأمراض الجلدية",
+      "aliases_en": [
+        "dermatology",
+        "dermatologist",
+        "skin doctor",
+        "skin"
+      ],
+      "aliases_ar": [
+        "جلدية",
+        "الجلدية",
+        "جلد",
+        "أمراض جلدية",
+        "طبيب جلدية",
+        "جلدية وتجميل"
+      ]
+    },
+    {
+      "id": "PED",
+      "name_en": "Pediatrics",
+      "name_ar": "طب الأطفال",
+      "aliases_en": [
+        "pediatrics",
+        "paediatrics",
+        "pediatrician",
+        "children's doctor",
+        "kids doctor",
+        "child doctor"
+      ],
+      "aliases_ar": [
+        "أطفال",
+        "الأطفال",
+        "طب الأطفال",
+        "طبيب أطفال",
+        "دكتور أطفال"
+      ]
+    },
+    {
+      "id": "ENT",
+      "name_en": "Ear, Nose & Throat",
+      "name_ar": "الأنف والأذن والحنجرة",
+      "aliases_en": [
+        "ent",
+        "ear nose and throat",
+        "otolaryngology",
+        "otolaryngologist",
+        "ear doctor",
+        "throat doctor"
+      ],
+      "aliases_ar": [
+        "أنف وأذن",
+        "أنف وأذن وحنجرة",
+        "الأنف والأذن والحنجرة",
+        "انف واذن",
+        "طبيب أنف وأذن"
+      ]
+    },
+    {
+      "id": "OPH",
+      "name_en": "Ophthalmology",
+      "name_ar": "طب العيون",
+      "aliases_en": [
+        "ophthalmology",
+        "ophthalmologist",
+        "eye doctor",
+        "eyes"
+      ],
+      "aliases_ar": [
+        "عيون",
+        "العيون",
+        "رمد",
+        "طب العيون",
+        "طبيب عيون"
+      ]
+    },
+    {
+      "id": "GI",
+      "name_en": "Gastroenterology",
+      "name_ar": "الجهاز الهضمي",
+      "aliases_en": [
+        "gastroenterology",
+        "gastroenterologist",
+        "gi",
+        "stomach doctor",
+        "digestive system"
+      ],
+      "aliases_ar": [
+        "جهاز هضمي",
+        "الجهاز الهضمي",
+        "باطنة وجهاز هضمي",
+        "معدة",
+        "طبيب جهاز هضمي",
+        "كبد وجهاز هضمي"
+      ]
+    },
+    {
+      "id": "PULM",
+      "name_en": "Pulmonology",
+      "name_ar": "الأمراض الصدرية",
+      "aliases_en": [
+        "pulmonology",
+        "pulmonologist",
+        "chest doctor",
+        "lung doctor",
+        "lungs",
+        "respiratory"
+      ],
+      "aliases_ar": [
+        "صدر",
+        "صدرية",
+        "الأمراض الصدرية",
+        "أمراض صدرية",
+        "طبيب صدر",
+        "رئة"
+      ]
+    },
+    {
+      "id": "OBGYN",
+      "name_en": "Obstetrics & Gynecology",
+      "name_ar": "النساء والتوليد",
+      "aliases_en": [
+        "obstetrics and gynecology",
+        "obgyn",
+        "ob-gyn",
+        "gynecology",
+        "gynecologist",
+        "obstetrician",
+        "women's health"
+      ],
+      "aliases_ar": [
+        "نساء وتوليد",
+        "النساء والتوليد",
+        "نسائية",
+        "طبيبة نساء",
+        "أمراض النساء"
+      ]
+    },
+    {
+      "id": "URO",
+      "name_en": "Urology",
+      "name_ar": "المسالك البولية",
+      "aliases_en": [
+        "urology",
+        "urologist",
+        "urinary tract",
+        "kidney and bladder"
+      ],
+      "aliases_ar": [
+        "مسالك",
+        "مسالك بولية",
+        "المسالك البولية",
+        "طبيب مسالك"
+      ]
+    },
+    {
+      "id": "ENDO",
+      "name_en": "Endocrinology",
+      "name_ar": "الغدد الصماء",
+      "aliases_en": [
+        "endocrinology",
+        "endocrinologist",
+        "diabetes doctor",
+        "hormones",
+        "thyroid doctor"
+      ],
+      "aliases_ar": [
+        "غدد",
+        "غدد صماء",
+        "الغدد الصماء",
+        "سكر وغدد",
+        "طبيب غدد",
+        "السكري"
+      ]
+    },
+    {
+      "id": "PSY",
+      "name_en": "Psychiatry",
+      "name_ar": "الطب النفسي",
+      "aliases_en": [
+        "psychiatry",
+        "psychiatrist",
+        "mental health",
+        "psychological"
+      ],
+      "aliases_ar": [
+        "نفسية",
+        "طب نفسي",
+        "الطب النفسي",
+        "طبيب نفسي",
+        "الصحة النفسية"
+      ]
+    }
+  ],
+  "branch_specialties": {
+    "CAI": [
+      "IM",
+      "CARD",
+      "NEURO",
+      "ORTHO",
+      "DERM",
+      "PED",
+      "ENT",
+      "OPH",
+      "GI",
+      "PULM",
+      "OBGYN",
+      "URO",
+      "ENDO",
+      "PSY"
+    ],
+    "ALX": [
+      "CARD",
+      "NEURO",
+      "ORTHO",
+      "DERM"
+    ],
+    "GIZ": [
+      "IM",
+      "PED",
+      "ENT",
+      "OPH",
+      "GI",
+      "DERM",
+      "OBGYN",
+      "ORTHO"
+    ],
+    "RUH": [
+      "IM",
+      "CARD",
+      "NEURO",
+      "ORTHO",
+      "ENDO",
+      "PULM",
+      "URO",
+      "PSY",
+      "PED"
+    ],
+    "JED": [
+      "IM",
+      "CARD",
+      "PED",
+      "OBGYN",
+      "DERM",
+      "ENT",
+      "GI",
+      "OPH"
+    ],
+    "DXB": [
+      "IM",
+      "CARD",
+      "DERM",
+      "ORTHO",
+      "OBGYN",
+      "PSY",
+      "ENDO",
+      "NEURO"
+    ]
+  },
+  "doctors": [
+    {
+      "id": "D-CAI-IM-01",
+      "name_en": "Dr. Amr Soliman",
+      "name_ar": "د. عمرو سليمان",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "IM",
+      "branch_id": "CAI",
+      "years_experience": 25,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-CAI-CARD-01",
+      "name_en": "Dr. Mohamed Abdel-Aziz",
+      "name_ar": "د. محمد عبد العزيز",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "CARD",
+      "branch_id": "CAI",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-NEURO-01",
+      "name_en": "Dr. Sarah Hassan",
+      "name_ar": "د. سارة حسن",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "NEURO",
+      "branch_id": "CAI",
+      "years_experience": 16,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-CAI-NEURO-02",
+      "name_en": "Dr. Omar Fathy",
+      "name_ar": "د. عمر فتحي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "NEURO",
+      "branch_id": "CAI",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-ORTHO-01",
+      "name_en": "Dr. Nader Helmy",
+      "name_ar": "د. نادر حلمي",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "ORTHO",
+      "branch_id": "CAI",
+      "years_experience": 23,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-DERM-01",
+      "name_en": "Dr. Sarah Mahmoud",
+      "name_ar": "د. سارة محمود",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "DERM",
+      "branch_id": "CAI",
+      "years_experience": 9,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-CAI-PED-01",
+      "name_en": "Dr. Sameh Wahba",
+      "name_ar": "د. سامح وهبة",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "PED",
+      "branch_id": "CAI",
+      "years_experience": 18,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-CAI-ENT-01",
+      "name_en": "Dr. Tarek Mansour",
+      "name_ar": "د. طارق منصور",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "ENT",
+      "branch_id": "CAI",
+      "years_experience": 22,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-OPH-01",
+      "name_en": "Dr. Sherif Lotfy",
+      "name_ar": "د. شريف لطفي",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "OPH",
+      "branch_id": "CAI",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ]
+    },
+    {
+      "id": "D-CAI-GI-01",
+      "name_en": "Dr. Hany Rizk",
+      "name_ar": "د. هاني رزق",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "GI",
+      "branch_id": "CAI",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-PULM-01",
+      "name_en": "Dr. Tamer Shawky",
+      "name_ar": "د. تامر شوقي",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "PULM",
+      "branch_id": "CAI",
+      "years_experience": 21,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-OBGYN-01",
+      "name_en": "Dr. Ghada Samir",
+      "name_ar": "د. غادة سمير",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "OBGYN",
+      "branch_id": "CAI",
+      "years_experience": 20,
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-CAI-URO-01",
+      "name_en": "Dr. Mai Ashour",
+      "name_ar": "د. مي عاشور",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "URO",
+      "branch_id": "CAI",
+      "years_experience": 23,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-ENDO-01",
+      "name_en": "Dr. Ahmed El-Sayed",
+      "name_ar": "د. أحمد السيد",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "ENDO",
+      "branch_id": "CAI",
+      "years_experience": 22,
+      "languages": [
+        "Arabic",
+        "English",
+        "German"
+      ],
+      "working_days": [
+        "Sunday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-ENDO-02",
+      "name_en": "Dr. Mostafa Kamal",
+      "name_ar": "د. مصطفى كمال",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "ENDO",
+      "branch_id": "CAI",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-CAI-PSY-01",
+      "name_en": "Dr. Shaimaa Hamdy",
+      "name_ar": "د. شيماء حمدي",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "PSY",
+      "branch_id": "CAI",
+      "years_experience": 21,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-ALX-CARD-01",
+      "name_en": "Dr. Nahla Eid",
+      "name_ar": "د. نهلة عيد",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "CARD",
+      "branch_id": "ALX",
+      "years_experience": 23,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-ALX-NEURO-01",
+      "name_en": "Dr. Ehab Salem",
+      "name_ar": "د. إيهاب سالم",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "NEURO",
+      "branch_id": "ALX",
+      "years_experience": 6,
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-ALX-ORTHO-01",
+      "name_en": "Dr. Adel Shalaby",
+      "name_ar": "د. عادل شلبي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "ORTHO",
+      "branch_id": "ALX",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English",
+        "German"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-ALX-DERM-01",
+      "name_en": "Dr. Noha Ramadan",
+      "name_ar": "د. نهى رمضان",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "DERM",
+      "branch_id": "ALX",
+      "years_experience": 18,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-ALX-DERM-02",
+      "name_en": "Dr. Salma Nabil",
+      "name_ar": "د. سلمى نبيل",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "DERM",
+      "branch_id": "ALX",
+      "years_experience": 18,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-GIZ-IM-01",
+      "name_en": "Dr. Marwa Tawfik",
+      "name_ar": "د. مروة توفيق",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "IM",
+      "branch_id": "GIZ",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-GIZ-PED-01",
+      "name_en": "Dr. Mona Abdel-Rahman",
+      "name_ar": "د. منى عبد الرحمن",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "PED",
+      "branch_id": "GIZ",
+      "years_experience": 9,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday"
+      ]
+    },
+    {
+      "id": "D-GIZ-PED-02",
+      "name_en": "Dr. Dalia Fouad",
+      "name_ar": "د. داليا فؤاد",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "PED",
+      "branch_id": "GIZ",
+      "years_experience": 7,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-GIZ-ENT-01",
+      "name_en": "Dr. Ayman Badawi",
+      "name_ar": "د. أيمن بدوي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "ENT",
+      "branch_id": "GIZ",
+      "years_experience": 5,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-GIZ-OPH-01",
+      "name_en": "Dr. Nermeen Hegazy",
+      "name_ar": "د. نرمين حجازي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "OPH",
+      "branch_id": "GIZ",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-GIZ-GI-01",
+      "name_en": "Dr. Hala Selim",
+      "name_ar": "د. هالة سليم",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "GI",
+      "branch_id": "GIZ",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-GIZ-DERM-01",
+      "name_en": "Dr. Inas Mourad",
+      "name_ar": "د. إيناس مراد",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "DERM",
+      "branch_id": "GIZ",
+      "years_experience": 6,
+      "languages": [
+        "Arabic",
+        "English",
+        "German"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-GIZ-OBGYN-01",
+      "name_en": "Dr. Islam Zaki",
+      "name_ar": "د. إسلام زكي",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "OBGYN",
+      "branch_id": "GIZ",
+      "years_experience": 21,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-GIZ-ORTHO-01",
+      "name_en": "Dr. Ramy Abdel-Fattah",
+      "name_ar": "د. رامي عبد الفتاح",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "ORTHO",
+      "branch_id": "GIZ",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-RUH-IM-01",
+      "name_en": "Dr. Maysoon Al-Qubaisi",
+      "name_ar": "د. ميسون القبيسي",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "IM",
+      "branch_id": "RUH",
+      "years_experience": 24,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-RUH-IM-02",
+      "name_en": "Dr. Latifa Al-Muhairi",
+      "name_ar": "د. لطيفة المهيري",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "IM",
+      "branch_id": "RUH",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-RUH-CARD-01",
+      "name_en": "Dr. Khalid Al-Mansouri",
+      "name_ar": "د. خالد المنصوري",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "CARD",
+      "branch_id": "RUH",
+      "years_experience": 21,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-RUH-CARD-02",
+      "name_en": "Dr. Layla Nasser",
+      "name_ar": "د. ليلى ناصر",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "CARD",
+      "branch_id": "RUH",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-RUH-NEURO-01",
+      "name_en": "Dr. Abdulrahman Al-Shammari",
+      "name_ar": "د. عبد الرحمن الشمري",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "NEURO",
+      "branch_id": "RUH",
+      "years_experience": 7,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-RUH-ORTHO-01",
+      "name_en": "Dr. Saud Al-Harbi",
+      "name_ar": "د. سعود الحربي",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "ORTHO",
+      "branch_id": "RUH",
+      "years_experience": 22,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-RUH-ENDO-01",
+      "name_en": "Dr. Fatima Al-Zaabi",
+      "name_ar": "د. فاطمة الزعابي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "ENDO",
+      "branch_id": "RUH",
+      "years_experience": 8,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-RUH-PULM-01",
+      "name_en": "Dr. Ghadeer Al-Qurashi",
+      "name_ar": "د. غدير القرشي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "PULM",
+      "branch_id": "RUH",
+      "years_experience": 9,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-RUH-URO-01",
+      "name_en": "Dr. Sultan Al-Mutairi",
+      "name_ar": "د. سلطان المطيري",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "URO",
+      "branch_id": "RUH",
+      "years_experience": 25,
+      "languages": [
+        "Arabic",
+        "English",
+        "French"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-RUH-URO-02",
+      "name_en": "Dr. Jawaher Al-Rumaihi",
+      "name_ar": "د. جواهر الرميحي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "URO",
+      "branch_id": "RUH",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ]
+    },
+    {
+      "id": "D-RUH-PSY-01",
+      "name_en": "Dr. Majed Al-Ghamdi",
+      "name_ar": "د. ماجد الغامدي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "PSY",
+      "branch_id": "RUH",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-RUH-PED-01",
+      "name_en": "Dr. Ziyad Al-Rashidi",
+      "name_ar": "د. زياد الرشيدي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "PED",
+      "branch_id": "RUH",
+      "years_experience": 8,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-JED-IM-01",
+      "name_en": "Dr. Rashid Al-Ketbi",
+      "name_ar": "د. راشد الكتبي",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "IM",
+      "branch_id": "JED",
+      "years_experience": 23,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-JED-CARD-01",
+      "name_en": "Dr. Shahad Al-Harthi",
+      "name_ar": "د. شهد الحارثي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "CARD",
+      "branch_id": "JED",
+      "years_experience": 6,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-JED-PED-01",
+      "name_en": "Dr. Aisha Al-Qasimi",
+      "name_ar": "د. عائشة القاسمي",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "PED",
+      "branch_id": "JED",
+      "years_experience": 18,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-JED-PED-02",
+      "name_en": "Dr. Hazza Al-Suwaidi",
+      "name_ar": "د. هزاع السويدي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "PED",
+      "branch_id": "JED",
+      "years_experience": 5,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-JED-OBGYN-01",
+      "name_en": "Dr. Fahad Al-Subaie",
+      "name_ar": "د. فهد السبيعي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "OBGYN",
+      "branch_id": "JED",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-JED-DERM-01",
+      "name_en": "Dr. Talal Al-Juhani",
+      "name_ar": "د. طلال الجهني",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "DERM",
+      "branch_id": "JED",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ]
+    },
+    {
+      "id": "D-JED-ENT-01",
+      "name_en": "Dr. Bandar Al-Zahrani",
+      "name_ar": "د. بندر الزهراني",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "ENT",
+      "branch_id": "JED",
+      "years_experience": 12,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Sunday",
+        "Tuesday"
+      ]
+    },
+    {
+      "id": "D-JED-GI-01",
+      "name_en": "Dr. Dana Al-Romaithi",
+      "name_ar": "د. دانة الرميثي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "GI",
+      "branch_id": "JED",
+      "years_experience": 7,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-JED-OPH-01",
+      "name_en": "Dr. Afnan Al-Shahrani",
+      "name_ar": "د. أفنان الشهراني",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "OPH",
+      "branch_id": "JED",
+      "years_experience": 22,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Saturday",
+        "Monday",
+        "Wednesday",
+        "Thursday"
+      ]
+    },
+    {
+      "id": "D-DXB-IM-01",
+      "name_en": "Dr. Faisal Al-Otaibi",
+      "name_ar": "د. فيصل العتيبي",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "IM",
+      "branch_id": "DXB",
+      "years_experience": 13,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Thursday",
+        "Friday"
+      ]
+    },
+    {
+      "id": "D-DXB-CARD-01",
+      "name_en": "Dr. Wafa Al-Mutawa",
+      "name_ar": "د. وفاء المطوع",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "CARD",
+      "branch_id": "DXB",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-DERM-01",
+      "name_en": "Dr. Bushra Al-Yami",
+      "name_ar": "د. بشرى اليامي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "DERM",
+      "branch_id": "DXB",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Wednesday",
+        "Thursday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-ORTHO-01",
+      "name_en": "Dr. Noura Al-Ajmi",
+      "name_ar": "د. نورة العجمي",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "ORTHO",
+      "branch_id": "DXB",
+      "years_experience": 22,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-OBGYN-01",
+      "name_en": "Dr. Mariam Al-Hammadi",
+      "name_ar": "د. مريم الحمادي",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "OBGYN",
+      "branch_id": "DXB",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-PSY-01",
+      "name_en": "Dr. Turki Al-Shehri",
+      "name_ar": "د. تركي الشهري",
+      "gender": "male",
+      "title_en": "Consultant",
+      "title_ar": "استشاري",
+      "specialty_id": "PSY",
+      "branch_id": "DXB",
+      "years_experience": 15,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-ENDO-01",
+      "name_en": "Dr. Hessa Al-Marri",
+      "name_ar": "د. حصة المري",
+      "gender": "female",
+      "title_en": "Consultant",
+      "title_ar": "استشارية",
+      "specialty_id": "ENDO",
+      "branch_id": "DXB",
+      "years_experience": 17,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-ENDO-02",
+      "name_en": "Dr. Nawaf Al-Dossary",
+      "name_ar": "د. نواف الدوسري",
+      "gender": "male",
+      "title_en": "Specialist",
+      "title_ar": "أخصائي",
+      "specialty_id": "ENDO",
+      "branch_id": "DXB",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English"
+      ],
+      "working_days": [
+        "Tuesday",
+        "Wednesday",
+        "Friday",
+        "Saturday"
+      ]
+    },
+    {
+      "id": "D-DXB-NEURO-01",
+      "name_en": "Dr. Rawan Al-Malki",
+      "name_ar": "د. روان المالكي",
+      "gender": "female",
+      "title_en": "Specialist",
+      "title_ar": "أخصائية",
+      "specialty_id": "NEURO",
+      "branch_id": "DXB",
+      "years_experience": 11,
+      "languages": [
+        "Arabic",
+        "English",
+        "Hindi"
+      ],
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ]
+    }
+  ]
+}

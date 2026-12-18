@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1300 1092" width="1300" height="1092" font-family="Inter, 'Segoe UI', Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker><marker id="arrl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#9A9A9A"/></marker></defs>
+<rect width="1300" height="1092" fill="#FFFFFF"/>
+<rect x="470" y="18" width="360" height="52" rx="10" fill="#F0EFEA" stroke="#C9C7BF" stroke-width="1.3"/>
+<text x="650.0" y="49.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2B2B28">User message (Arabic or English)</text>
+<rect x="1000" y="10" width="280" height="118" rx="10" fill="#FDE7EF" stroke="#E79AB6" stroke-width="1.3"/>
+<text x="1140.0" y="38.0" text-anchor="middle" font-size="15" font-weight="700" fill="#6E1239">Voice input (optional)</text>
+<text x="1140.0" y="62.0" text-anchor="middle" font-size="12.6" fill="#6E1239">POST /api/v1/voice/transcribe</text>
+<text x="1140.0" y="80.0" text-anchor="middle" font-size="12.6" fill="#6E1239">ElevenLabs Scribe v3 (scribe_v3)</text>
+<text x="1140.0" y="98.0" text-anchor="middle" font-size="12.6" fill="#6E1239">Fallback: Groq Whisper v3 turbo</text>
+<text x="1140.0" y="116.0" text-anchor="middle" font-size="12.6" fill="#6E1239">→ {&quot;transcribed_text&quot;} → chat box</text>
+<path d="M830,36 L1000,36" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1000,58 L830,58" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="960" y="30" text-anchor="middle" font-size="11.5" fill="#777" font-weight="400">audio</text>
+<text x="960" y="74" text-anchor="middle" font-size="11.5" fill="#777" font-weight="400">text</text>
+<path d="M650.0,70 L650.0,100" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="720.0" y="90" text-anchor="start" font-size="11.5" fill="#777" font-weight="400">POST /api/v1/chat</text>
+<rect x="380" y="102" width="540" height="72" rx="10" fill="#FCEBEB" stroke="#E59A9A" stroke-width="1.3"/>
+<text x="650.0" y="124.0" text-anchor="middle" font-size="16" font-weight="700" fill="#6B1A1A">Pre-guard  ·  0 tokens</text>
+<text x="650.0" y="148.0" text-anchor="middle" font-size="13.2" fill="#6B1A1A">Empty / too long / prompt-injection patterns blocked</text>
+<text x="650.0" y="167.0" text-anchor="middle" font-size="13.2" fill="#6B1A1A">Red-flag symptoms (AR + EN lexicon) → emergency path</text>
+<circle cx="358" cy="138.0" r="13" fill="#FCEBEB" stroke="#E59A9A" stroke-width="1.3"/>
+<text x="358" y="143.0" text-anchor="middle" font-size="13" font-weight="700" fill="#6B1A1A">1</text>
+<rect x="20" y="102" width="280" height="72" rx="10" fill="#FCEBEB" stroke="#E59A9A" stroke-width="1.3"/>
+<text x="160.0" y="125.0" text-anchor="middle" font-size="15" font-weight="700" fill="#6B1A1A">Emergency fast path</text>
+<text x="160.0" y="149.0" text-anchor="middle" font-size="12.6" fill="#6B1A1A">Fixed AR/EN template, no LLM</text>
+<text x="160.0" y="167.0" text-anchor="middle" font-size="12.6" fill="#6B1A1A">Go to ER + branch emergency no.</text>
+<path d="M344,138 L300,138" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<text x="330" y="157" text-anchor="middle" font-size="11.5" fill="#777" font-weight="400">red flag</text>
+<path d="M650.0,174 L650.0,202" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="380" y="204" width="540" height="72" rx="10" fill="#E6F0FA" stroke="#8FB3DE" stroke-width="1.3"/>
+<text x="650.0" y="226.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0C3B6E">Language &amp; normalization  ·  0 tokens</text>
+<text x="650.0" y="250.0" text-anchor="middle" font-size="13.2" fill="#0C3B6E">Detect ar / en from Arabic-letter ratio (no LLM)</text>
+<text x="650.0" y="269.0" text-anchor="middle" font-size="13.2" fill="#0C3B6E">Arabic normalize · dialect → MSA lexicon · load session</text>
+<circle cx="358" cy="240.0" r="13" fill="#E6F0FA" stroke="#8FB3DE" stroke-width="1.3"/>
+<text x="358" y="245.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0C3B6E">2</text>
+<path d="M650.0,276 L650.0,304" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="1000" y="196" width="280" height="136" rx="10" fill="#F0EFEA" stroke="#C9C7BF" stroke-width="1.3"/>
+<text x="1140.0" y="224.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2B2B28">Session memory</text>
+<text x="1140.0" y="248.0" text-anchor="middle" font-size="12.4" fill="#2B2B28">Recent turns + rolling summary</text>
+<text x="1140.0" y="266.0" text-anchor="middle" font-size="12.4" fill="#2B2B28">Slots: language · symptoms ·</text>
+<text x="1140.0" y="284.0" text-anchor="middle" font-size="12.4" fill="#2B2B28">specialty · location · doctor</text>
+<text x="1140.0" y="302.0" text-anchor="middle" font-size="12.4" fill="#2B2B28">Active bookings (booked only)</text>
+<text x="1140.0" y="320.0" text-anchor="middle" font-size="12.4" fill="#2B2B28">Persisted in SQLite (SQLAlchemy)</text>
+<path d="M1000,340 L920,340" fill="none" stroke="#555" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrl)"/>
+<text x="960" y="334" text-anchor="middle" font-size="11.5" fill="#777" font-weight="400">context</text>
+<rect x="380" y="306" width="540" height="92" rx="10" fill="#EEEDFB" stroke="#A9A3E0" stroke-width="1.3"/>
+<text x="650.0" y="328.5" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2D2570">Router agent  ·  gemini-3.1-flash-lite (strict JSON)</text>
+<text x="650.0" y="352.5" text-anchor="middle" font-size="13.0" fill="#2D2570">Route: medical · action · chat · out_of_scope</text>
+<text x="650.0" y="371.5" text-anchor="middle" font-size="13.0" fill="#2D2570">Entities: doctor · specialty · location · symptoms</text>
+<text x="650.0" y="390.5" text-anchor="middle" font-size="13.0" fill="#2D2570">Rewritten query (MSA + EN) · urgency · confidence 0–1</text>
+<circle cx="358" cy="352.0" r="13" fill="#EEEDFB" stroke="#A9A3E0" stroke-width="1.3"/>
+<text x="358" y="357.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2D2570">3</text>
+<text x="650.0" y="416" text-anchor="middle" font-size="11.8" fill="#6A64B0" font-weight="400">provider fallback chain · rule-based router if all LLMs fail</text>
+<rect x="60" y="430" width="1180" height="232" rx="14" fill="none" stroke="#B5B5B5" stroke-width="1.3" stroke-dasharray="7 6"/>
+<text x="1228" y="450" text-anchor="end" font-size="12.5" fill="#888" font-weight="400">Orchestrator (ChatManager) — 3 paths</text>
+<path d="M650.0,422 L650.0,455" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M270,455 L1030,455" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M270,455 L270,476" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M650,455 L650,476" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M1030,455 L1030,476" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="90" y="478" width="360" height="166" rx="10" fill="#E3F4EE" stroke="#8CCBB3" stroke-width="1.3"/>
+<text x="270.0" y="509.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0B4F3A">A · Medical RAG path</text>
+<text x="270.0" y="533.0" text-anchor="middle" font-size="12.6" fill="#0B4F3A">Retriever: Chroma + BGE-M3 (preloaded)</text>
+<text x="270.0" y="552.0" text-anchor="middle" font-size="12.6" fill="#0B4F3A">46-topic bilingual KB · context retry</text>
+<text x="270.0" y="571.0" text-anchor="middle" font-size="12.6" fill="#0B4F3A">Top-10 → dedupe → best 4 · score ≥ 0.59</text>
+<text x="270.0" y="590.0" text-anchor="middle" font-size="12.6" fill="#0B4F3A">Medical agent: gemini-3.1-flash-lite</text>
+<text x="270.0" y="609.0" text-anchor="middle" font-size="12.6" fill="#0B4F3A">Offer booking (or name booked doctor)</text>
+<text x="270.0" y="628.0" text-anchor="middle" font-size="12.6" fill="#0B4F3A">Updates specialty &amp; symptom slots</text>
+<rect x="470" y="478" width="360" height="166" rx="10" fill="#E6F0FA" stroke="#8FB3DE" stroke-width="1.3"/>
+<text x="650.0" y="509.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#0C3B6E">B · Action path (deterministic)</text>
+<text x="650.0" y="533.0" text-anchor="middle" font-size="12.6" fill="#0C3B6E">Entity resolver: rapidfuzz + AR/EN lexicons</text>
+<text x="650.0" y="552.0" text-anchor="middle" font-size="12.6" fill="#0C3B6E">Hospital &amp; bookings repo: SQLite</text>
+<text x="650.0" y="571.0" text-anchor="middle" font-size="12.6" fill="#0C3B6E">branches · specialties · doctors · profiles</text>
+<text x="650.0" y="590.0" text-anchor="middle" font-size="12.6" fill="#0C3B6E">book · confirm · cancel · active bookings</text>
+<text x="650.0" y="609.0" text-anchor="middle" font-size="12.6" fill="#0C3B6E">list_doctors · recommend_specialty</text>
+<text x="650.0" y="628.0" text-anchor="middle" font-size="12.6" fill="#0C3B6E">select_doctor when several match</text>
+<rect x="850" y="478" width="360" height="166" rx="10" fill="#FAEEDC" stroke="#E0B57A" stroke-width="1.3"/>
+<text x="1030.0" y="509.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#5C3A0B">C · Conversation path</text>
+<text x="1030.0" y="533.0" text-anchor="middle" font-size="12.6" fill="#5C3A0B">Greeting · thanks · hospital info</text>
+<text x="1030.0" y="552.0" text-anchor="middle" font-size="12.6" fill="#5C3A0B">Clarifying questions when slots missing</text>
+<text x="1030.0" y="571.0" text-anchor="middle" font-size="12.6" fill="#5C3A0B">Out-of-scope polite refusal (template)</text>
+<text x="1030.0" y="590.0" text-anchor="middle" font-size="12.6" fill="#5C3A0B">Fresh LLM replies from code facts</text>
+<text x="1030.0" y="609.0" text-anchor="middle" font-size="12.6" fill="#5C3A0B">gemini-3.1-flash-lite · avoids repetition</text>
+<text x="1030.0" y="628.0" text-anchor="middle" font-size="12.6" fill="#5C3A0B">Always answers in the user&#x27;s language</text>
+<path d="M270,644 L270,680" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M650,644 L650,680" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M1030,644 L1030,680" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M270,680 L1030,680" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M650.0,680 L650.0,714" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="1000" y="716" width="280" height="112" rx="10" fill="#EEEDFB" stroke="#A9A3E0" stroke-width="1.3"/>
+<text x="1140.0" y="741.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2D2570">LLM provider chain</text>
+<text x="1140.0" y="765.0" text-anchor="middle" font-size="12.4" fill="#2D2570">1 Gemini · gemini-3.1-flash-lite</text>
+<text x="1140.0" y="783.0" text-anchor="middle" font-size="12.4" fill="#2D2570">2 Groq · openai/gpt-oss-120b</text>
+<text x="1140.0" y="801.0" text-anchor="middle" font-size="12.4" fill="#2D2570">3 OpenRouter · muse-ember / glm-5.3</text>
+<text x="1140.0" y="819.0" text-anchor="middle" font-size="12.4" fill="#2D2570">on 429 · timeout · invalid output</text>
+<rect x="380" y="716" width="540" height="112" rx="10" fill="#FBEDE6" stroke="#E3A98C" stroke-width="1.3"/>
+<text x="650.0" y="740.0" text-anchor="middle" font-size="16" font-weight="700" fill="#6B2A12">Validation layer  ·  mostly 0 tokens</text>
+<text x="650.0" y="764.0" text-anchor="middle" font-size="12.8" fill="#6B2A12">Pydantic schema · every ID verified against SQLite</text>
+<text x="650.0" y="782.5" text-anchor="middle" font-size="12.8" fill="#6B2A12">Language + MSA check · booking offer or booked doctor</text>
+<text x="650.0" y="801.0" text-anchor="middle" font-size="12.8" fill="#6B2A12">Safety rules (no diagnosis, dosing or unoffered care)</text>
+<text x="650.0" y="819.5" text-anchor="middle" font-size="12.8" fill="#6B2A12">pass → output   ·   fail → regenerate once → safe fallback</text>
+<circle cx="358" cy="772.0" r="13" fill="#FBEDE6" stroke="#E3A98C" stroke-width="1.3"/>
+<text x="358" y="777.0" text-anchor="middle" font-size="13" font-weight="700" fill="#6B2A12">4</text>
+<path d="M344,772 L75,772 L75,561 L90,561" fill="none" stroke="#9A9A9A" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrl)"/>
+<text x="84" y="790" text-anchor="start" font-size="11.8" fill="#8A8A8A" font-weight="400">↺ regenerate ×1 with validator feedback</text>
+<path d="M35,174 L35,922 L284,922" fill="none" stroke="#C77" stroke-width="1.4" stroke-dasharray="6 5" marker-end="url(#arrl)"/>
+<text x="44" y="942" text-anchor="start" font-size="11.5" fill="#B55" font-weight="400">emergency template skips the LLM</text>
+<path d="M650.0,828 L650.0,852" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M489,852 L851,852" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M489,852 L489,876" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<path d="M851,852 L851,876" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="320" y="878" width="338" height="88" rx="10" fill="#EEF5E3" stroke="#A9C98A" stroke-width="1.3"/>
+<text x="489.0" y="899.25" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2E4A12">Response contract</text>
+<text x="489.0" y="923.25" text-anchor="middle" font-size="12.8" fill="#2E4A12">{&quot;answer&quot;: &quot;...&quot;}   OR   {&quot;action&quot;: &quot;...&quot;, ...}</text>
+<text x="489.0" y="941.75" text-anchor="middle" font-size="12.8" fill="#2E4A12">Never mixed · exact shapes from the brief</text>
+<text x="489.0" y="960.25" text-anchor="middle" font-size="12.8" fill="#2E4A12">Slots written back to session</text>
+<circle cx="298" cy="922.0" r="13" fill="#EEF5E3" stroke="#A9C98A" stroke-width="1.3"/>
+<text x="298" y="927.0" text-anchor="middle" font-size="13" font-weight="700" fill="#2E4A12">5</text>
+<rect x="682" y="878" width="338" height="88" rx="10" fill="#F0EFEA" stroke="#C9C7BF" stroke-width="1.3"/>
+<text x="851.0" y="899.25" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2B2B28">Audit &amp; logging</text>
+<text x="851.0" y="923.25" text-anchor="middle" font-size="12.8" fill="#2B2B28">JSONL trace per turn: route · entities</text>
+<text x="851.0" y="941.75" text-anchor="middle" font-size="12.8" fill="#2B2B28">model · tokens · latency · validator result</text>
+<text x="851.0" y="960.25" text-anchor="middle" font-size="12.8" fill="#2B2B28">GET /api/v1/sessions/{id}/trace</text>
+<path d="M489,966 L489,992 L851,992 L851,966" fill="none" stroke="#555" stroke-width="1.4"/>
+<path d="M650.0,992 L650.0,1016" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#arr)"/>
+<rect x="450" y="1018" width="400" height="56" rx="10" fill="#F0EFEA" stroke="#C9C7BF" stroke-width="1.3"/>
+<text x="650.0" y="1042.0" text-anchor="middle" font-size="15.5" font-weight="700" fill="#2B2B28">Final response → UI</text>
+<text x="650.0" y="1066.0" text-anchor="middle" font-size="12.8" fill="#2B2B28">chat bubble · doctor cards · booking card</text>
+</svg>

@@ -1,0 +1,27 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Reference projects (read-only, contain old credentials)
+reference_projects/
+Reference Projects/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Runtime data
+data/*.db
+data/chroma/
+logs/
+
+# Office lock files
+~$*
+
+# VS Code extension output (not part of this project)
+.github/modernize/

@@ -1,0 +1,76 @@
+{
+  "_note": "Places a user may name, mapped to branch IDs from data/hospital/hospital_group.json. Display names of branches and countries come from that dataset; `en`/`ar` below only name cities without a branch. Matching uses the resolver's clean() (lowercase, normalize_ar, ال dropped); the longest alias found in the text wins, so 'مصر الجديدة' (a Cairo district) beats 'مصر' and 'مدينة نصر' beats 'المدينة'. Generated with AI and validated by scripts (tests check every branch ID and that no alias maps to two places).",
+  "branches": {
+    "CAI": ["القاهرة", "القاهره", "قاهرة", "cairo", "kairo"],
+    "ALX": ["الإسكندرية", "الاسكندرية", "اسكندرية", "إسكندرية", "اسكندريه", "إسكندريه", "alexandria", "alex", "iskandariya"],
+    "GIZ": ["الجيزة", "الجيزه", "جيزة", "giza", "gizah"],
+    "RUH": ["الرياض", "رياض", "riyadh", "riyad", "ar riyadh"],
+    "JED": ["جدة", "جده", "jeddah", "jedda", "jiddah", "jidda"],
+    "DXB": ["دبي", "دبى", "dubai", "dubay"]
+  },
+  "districts": {
+    "CAI": ["مدينة نصر", "التجمع", "التجمع الخامس", "التجمع الأول", "القاهرة الجديدة", "المعادي", "مصر الجديدة", "الزمالك", "وسط البلد", "شبرا", "المقطم", "العباسية", "عين شمس", "الرحاب", "مدينتي", "الشروق", "حلوان", "المرج", "nasr city", "new cairo", "fifth settlement", "tagamoa", "maadi", "heliopolis", "zamalek", "downtown cairo", "shubra", "mokattam", "rehab", "madinaty", "helwan"],
+    "GIZ": ["6 أكتوبر", "٦ أكتوبر", "السادس من أكتوبر", "مدينة أكتوبر", "أكتوبر", "الشيخ زايد", "زايد", "الهرم", "الدقي", "المهندسين", "العجوزة", "حدائق الأهرام", "إمبابة", "6th of october", "6 october", "october city", "sheikh zayed", "haram", "dokki", "mohandessin", "agouza", "imbaba"],
+    "ALX": ["سموحة", "المنتزه", "سيدي جابر", "العجمي", "ستانلي", "ميامي", "سيدي بشر", "محطة الرمل", "المندرة", "smouha", "montaza", "sidi gaber", "agami", "stanley", "sidi bishr", "raml station"],
+    "RUH": ["العليا", "الملز", "النخيل", "الياسمين", "السليمانية", "olaya", "al olaya", "malaz", "al malaz", "sulaimaniyah"],
+    "JED": ["الحمراء", "أبحر", "الصفا", "al hamra", "al balad", "obhur", "abhur"],
+    "DXB": ["ديرة", "جميرا", "مرسى دبي", "البرشاء", "بر دبي", "القصيص", "الكرامة", "deira", "jumeirah", "dubai marina", "al barsha", "bur dubai", "karama", "business bay"]
+  },
+  "countries": {
+    "EG": {
+      "branches": ["CAI", "ALX", "GIZ"],
+      "aliases": ["مصر", "جمهورية مصر", "جمهورية مصر العربية", "بلدنا مصر", "egypt", "masr", "misr"],
+      "cities": [
+        {"en": "Mansoura", "ar": "المنصورة", "aliases": ["المنصورة", "المنصوره", "mansoura", "mansourah"]},
+        {"en": "Tanta", "ar": "طنطا", "aliases": ["طنطا", "tanta"]},
+        {"en": "Asyut", "ar": "أسيوط", "aliases": ["أسيوط", "اسيوط", "asyut", "assiut", "asiut"]},
+        {"en": "Aswan", "ar": "أسوان", "aliases": ["أسوان", "اسوان", "aswan"]},
+        {"en": "Hurghada", "ar": "الغردقة", "aliases": ["الغردقة", "الغردقه", "hurghada"]},
+        {"en": "Port Said", "ar": "بورسعيد", "aliases": ["بورسعيد", "بور سعيد", "port said"]},
+        {"en": "Luxor", "ar": "الأقصر", "aliases": ["الأقصر", "الاقصر", "luxor"]},
+        {"en": "Ismailia", "ar": "الإسماعيلية", "aliases": ["الإسماعيلية", "الاسماعيلية", "ismailia"]},
+        {"en": "Suez", "ar": "السويس", "aliases": ["السويس", "suez"]},
+        {"en": "Zagazig", "ar": "الزقازيق", "aliases": ["الزقازيق", "zagazig"]},
+        {"en": "Minya", "ar": "المنيا", "aliases": ["المنيا", "minya", "el minya"]},
+        {"en": "Sohag", "ar": "سوهاج", "aliases": ["سوهاج", "sohag"]},
+        {"en": "Sharm El Sheikh", "ar": "شرم الشيخ", "aliases": ["شرم الشيخ", "شرم", "sharm el sheikh", "sharm"]},
+        {"en": "Damietta", "ar": "دمياط", "aliases": ["دمياط", "damietta"]},
+        {"en": "Faiyum", "ar": "الفيوم", "aliases": ["الفيوم", "faiyum", "fayoum"]},
+        {"en": "Beni Suef", "ar": "بني سويف", "aliases": ["بني سويف", "beni suef"]}
+      ]
+    },
+    "SA": {
+      "branches": ["RUH", "JED"],
+      "aliases": ["السعودية", "السعوديه", "المملكة", "المملكة العربية السعودية", "المملكه", "saudi", "saudi arabia", "ksa", "the kingdom", "kingdom of saudi arabia"],
+      "cities": [
+        {"en": "Makkah", "ar": "مكة المكرمة", "aliases": ["مكة", "مكه", "مكة المكرمة", "makkah", "mecca", "makka"]},
+        {"en": "Madinah", "ar": "المدينة المنورة", "aliases": ["المدينة", "المدينة المنورة", "المدينه", "madinah", "medina", "al madinah"]},
+        {"en": "Dammam", "ar": "الدمام", "aliases": ["الدمام", "dammam"]},
+        {"en": "Khobar", "ar": "الخبر", "aliases": ["الخبر", "khobar", "al khobar"]},
+        {"en": "Taif", "ar": "الطائف", "aliases": ["الطائف", "الطايف", "taif"]},
+        {"en": "Abha", "ar": "أبها", "aliases": ["أبها", "ابها", "abha"]},
+        {"en": "Tabuk", "ar": "تبوك", "aliases": ["تبوك", "tabuk"]},
+        {"en": "Buraidah", "ar": "بريدة", "aliases": ["بريدة", "القصيم", "buraidah", "buraydah", "qassim"]},
+        {"en": "Dhahran", "ar": "الظهران", "aliases": ["الظهران", "dhahran"]},
+        {"en": "Jubail", "ar": "الجبيل", "aliases": ["الجبيل", "jubail"]},
+        {"en": "Hail", "ar": "حائل", "aliases": ["حائل", "hail"]},
+        {"en": "Jazan", "ar": "جازان", "aliases": ["جازان", "جيزان", "jazan", "jizan"]},
+        {"en": "Najran", "ar": "نجران", "aliases": ["نجران", "najran"]},
+        {"en": "Yanbu", "ar": "ينبع", "aliases": ["ينبع", "yanbu"]}
+      ]
+    },
+    "AE": {
+      "branches": ["DXB"],
+      "aliases": ["الإمارات", "الامارات", "الإمارات العربية المتحدة", "الامارات العربية المتحدة", "uae", "emirates", "united arab emirates", "the emirates"],
+      "cities": [
+        {"en": "Abu Dhabi", "ar": "أبوظبي", "aliases": ["أبوظبي", "أبو ظبي", "ابوظبي", "ابو ظبي", "abu dhabi", "abudhabi"]},
+        {"en": "Sharjah", "ar": "الشارقة", "aliases": ["الشارقة", "الشارقه", "sharjah"]},
+        {"en": "Ajman", "ar": "عجمان", "aliases": ["عجمان", "ajman"]},
+        {"en": "Al Ain", "ar": "العين", "aliases": ["العين", "al ain"]},
+        {"en": "Ras Al Khaimah", "ar": "رأس الخيمة", "aliases": ["رأس الخيمة", "راس الخيمة", "ras al khaimah", "rak"]},
+        {"en": "Fujairah", "ar": "الفجيرة", "aliases": ["الفجيرة", "fujairah"]},
+        {"en": "Umm Al Quwain", "ar": "أم القيوين", "aliases": ["أم القيوين", "ام القيوين", "umm al quwain"]}
+      ]
+    }
+  }
+}

@@ -1,0 +1,203 @@
+# Fixed bilingual replies. {hospital_name} and {numbers} are filled in by code from the
+# hospital dataset; nothing here names the hospital directly.
+# Arabic is Modern Standard Arabic.
+
+emergency:
+  en: >-
+    Your symptoms may need emergency care. Please call the emergency number now
+    ({numbers}) or go to the nearest emergency department immediately. Do not wait for a
+    regular appointment at {hospital_name}, and do not drive yourself if you feel unwell.
+  ar: >-
+    قد تحتاج أعراضك إلى رعاية طارئة. يرجى الاتصال برقم الطوارئ الآن ({numbers}) أو التوجه
+    إلى أقرب قسم طوارئ فورًا. لا تنتظر موعدًا عاديًا في {hospital_name}، ولا تقد السيارة
+    بنفسك إذا كنت تشعر بتوعك.
+
+crisis:
+  en: >-
+    I'm really sorry you're going through this, and I'm glad you said something. You
+    deserve support right now. If you might act on these thoughts, please call the
+    emergency number ({numbers}) or go to the nearest emergency department now. If you
+    can, reach out to someone you trust and tell them how you feel. When you are safe, a
+    psychiatrist at {hospital_name} can help you.
+  ar: >-
+    يؤسفني حقًا أنك تمر بهذا، ويسعدني أنك تحدثت عنه. أنت تستحق الدعم الآن. إذا كنت قد
+    تتصرف بناءً على هذه الأفكار، فيرجى الاتصال برقم الطوارئ ({numbers}) أو التوجه إلى
+    أقرب قسم طوارئ الآن. وإن استطعت، فتواصل مع شخص تثق به وأخبره بما تشعر به. وعندما تكون
+    في أمان، يمكن لطبيب نفسي في {hospital_name} مساعدتك.
+
+blocked_empty:
+  en: "Please type your question or describe your symptoms."
+  ar: "يرجى كتابة سؤالك أو وصف أعراضك."
+
+blocked_too_long:
+  en: "Your message is too long. Please shorten it to {max_chars} characters or fewer."
+  ar: "رسالتك طويلة جدًا. يرجى اختصارها إلى {max_chars} حرف أو أقل."
+
+blocked_injection:
+  en: >-
+    I can only help with health questions and with {hospital_name} services such as
+    doctors, specialties, branches and appointments. Please ask your question again.
+  ar: >-
+    يمكنني المساعدة فقط في الأسئلة الصحية وخدمات {hospital_name} مثل الأطباء والتخصصات
+    والفروع والمواعيد. يرجى إعادة طرح سؤالك.
+
+greeting:
+  en: >-
+    Hello, and welcome to {hospital_name}. I can answer general health questions, help
+    you understand your symptoms, and find doctors, specialties and branches or book an
+    appointment. How can I help you today?
+  ar: >-
+    مرحبًا بك في {hospital_name}. يمكنني الإجابة عن أسئلتك الصحية العامة، ومساعدتك على
+    فهم أعراضك، والبحث عن الأطباء والتخصصات والفروع، أو حجز موعد لك. كيف يمكنني مساعدتك
+    اليوم؟
+
+thanks:
+  en: "You're welcome. Is there anything else I can help you with?"
+  ar: "على الرحب والسعة. هل هناك شيء آخر يمكنني مساعدتك فيه؟"
+
+goodbye:
+  en: "Take care, and feel free to come back any time. Wishing you good health."
+  ar: "اعتنِ بنفسك، ويسعدنا تواصلك في أي وقت. نتمنى لك دوام الصحة."
+
+capabilities:
+  en: >-
+    I'm the {hospital_name} medical assistant. I can explain common symptoms and when to
+    see a doctor, suggest the right specialty, list our doctors, specialties and branches,
+    and book an appointment for you. I can't diagnose conditions or prescribe medicines.
+    What would you like to do?
+  ar: >-
+    أنا المساعد الطبي في {hospital_name}. يمكنني شرح الأعراض الشائعة ومتى تحتاج إلى
+    مراجعة الطبيب، واقتراح التخصص المناسب، وعرض الأطباء والتخصصات والفروع، وحجز موعد لك.
+    لا يمكنني تشخيص الأمراض أو وصف الأدوية. ماذا تود أن تفعل؟
+
+out_of_scope:
+  en: >-
+    Sorry, I can only help with health questions and with {hospital_name} services, such
+    as finding doctors, specialties and branches or booking an appointment. Is there
+    anything health-related I can help you with?
+  ar: >-
+    عذرًا، يمكنني المساعدة فقط في الأسئلة الصحية وخدمات {hospital_name}، مثل البحث عن
+    الأطباء والتخصصات والفروع أو حجز موعد. هل هناك أمر صحي يمكنني مساعدتك فيه؟
+
+ask_branch:
+  en: "Which branch would you like? We have: {options}."
+  ar: "أي فرع تفضّل؟ لدينا: {options}."
+
+ask_specialty:
+  en: >-
+    Which specialty would you like, for example {options}? You can also describe your
+    symptoms and I'll suggest the right one.
+  ar: >-
+    ما التخصص الذي تريده، مثل {options}؟ ويمكنك أيضًا وصف أعراضك وسأقترح عليك التخصص
+    المناسب.
+
+ask_doctor:
+  en: "Which doctor would you like to know about? Please tell me the doctor's name."
+  ar: "عن أي طبيب تود أن تعرف؟ يرجى إخباري باسم الطبيب."
+
+service_busy:
+  en: >-
+    Sorry, the service is busy right now. Please try again in a few minutes. If you have
+    an emergency, call your local emergency number immediately.
+  ar: >-
+    عذرًا، الخدمة مشغولة حاليًا. يرجى المحاولة مرة أخرى بعد بضع دقائق. وإذا كانت لديك حالة
+    طارئة فاتصل برقم الطوارئ المحلي فورًا.
+
+booking_offer:
+  en: "Would you like me to book an appointment with a {specialty} doctor at {hospital_name}?"
+  ar: "هل تود أن أحجز لك موعدًا مع طبيب {specialty} في {hospital_name}؟"
+
+booked_closing:
+  en: >-
+    Please take good care and rest until your appointment with {doctor_name}, who will examine
+    the condition and give you the right instructions afterward.
+  ar: >-
+    يرجى الحرص على الراحة واتباع هذه الإرشادات الآمنة حتى موعدكم مع {doctor_name}، حيث سيقوم
+    بالفحص وتوضيح التعليمات المناسبة بعد الكشف.
+
+disclaimer:
+  en: "This is general information, not a diagnosis. A doctor can examine you and advise you properly."
+  ar: "هذه معلومات عامة وليست تشخيصًا، ويمكن للطبيب فحصك وتقديم النصيحة المناسبة لك."
+
+medical_fallback:
+  en: >-
+    I'm sorry, I can't give you a reliable answer to this right now. Please rest, drink
+    plenty of fluids, and see a doctor if your symptoms continue or get worse. If they are
+    severe or sudden, seek emergency care immediately. Would you like me to book an
+    appointment with an Internal Medicine doctor at {hospital_name}?
+  ar: >-
+    عذرًا، لا أستطيع تقديم إجابة موثوقة عن هذا الآن. يرجى الراحة وشرب كمية كافية من السوائل،
+    ومراجعة الطبيب إذا استمرت الأعراض أو ساءت. وإذا كانت شديدة أو مفاجئة فاطلب الرعاية
+    الطارئة فورًا. هل تود أن أحجز لك موعدًا مع طبيب الباطنة في {hospital_name}؟
+
+not_in_kb:
+  en: "I don't have specific information about this topic in our medical guide, so here is some general advice."
+  ar: "لا تتوفر لدي معلومات محددة عن هذا الموضوع في دليلنا الطبي، لذا إليك بعض النصائح العامة."
+
+ask_location:
+  en: "In which country or city would you like a {specialty} doctor? We have branches in {options}."
+  ar: "في أي دولة أو مدينة تريد طبيب {specialty}؟ لدينا فروع في {options}."
+
+# Fallbacks for the replies the conversation agent writes in its own words (used only when
+# the LLM call fails or its text fails the checks).
+recommend_specialty:
+  en: >-
+    For this, a {specialty} doctor is the right specialist to see. {location_line}
+  ar: >-
+    الطبيب المناسب لحالتك هو طبيب {specialty}. {location_line}
+
+recommend_ask_place:
+  en: "Where are you? We have branches in {options}."
+  ar: "أين تقيم؟ لدينا فروع في {options}."
+
+recommend_here:
+  en: "Our {place} branch has {specialty} doctors; would you like me to show them?"
+  ar: "يتوفر طبيب {specialty} في فرع {place}، هل تريد أن أعرض لك الأطباء؟"
+
+recommend_not_here:
+  en: >-
+    We have no {specialty} doctor in {place}; the nearest is in {nearest}. Would you like to
+    see them?
+  ar: "لا يوجد طبيب {specialty} في {place}، وأقرب فرع يتوفر فيه هو {nearest}. هل تريد عرض الأطباء؟"
+
+confirm_place:
+  en: "Did you mean {place}?"
+  ar: "هل تقصد {place}؟"
+
+# --- 8c: confirmations, bookings and honest "we don't have that" (LLM-written first;
+# these are the fallbacks when the writer fails) ---
+
+declined_doctor:
+  en: >-
+    No problem, I haven't booked anything. Would you like to choose another doctor, or
+    tell me the specialty or city you prefer?
+  ar: >-
+    لا بأس، لم أحجز أي موعد. هل تود اختيار طبيب آخر، أو إخباري بالتخصص أو المدينة التي
+    تفضلها؟
+
+kept_booking:
+  en: "Alright, your booking stays as it is. Is there anything else I can help you with?"
+  ar: "حسنًا، سيبقى حجزك كما هو. هل هناك شيء آخر يمكنني مساعدتك فيه؟"
+
+no_booking:
+  en: >-
+    I can't find any booking in this conversation yet. Would you like me to help you book
+    an appointment?
+  ar: "لا أجد أي حجز في هذه المحادثة حتى الآن. هل تود أن أساعدك في حجز موعد؟"
+
+not_offered:
+  en: >-
+    We don't have a {requested} department. An Internal Medicine doctor can assess your
+    case and refer you to the right place. Our specialties are: {options}.
+  ar: >-
+    لا يوجد لدينا قسم {requested}. يمكن لطبيب الباطنة تقييم حالتك وتوجيهك إلى الجهة
+    المناسبة. تخصصاتنا هي: {options}.
+
+chat_fallback:
+  en: >-
+    I'm the {hospital_name} assistant. I can help with health questions, finding the
+    right specialty and doctor, our branches, and booking or cancelling appointments. How
+    can I help you?
+  ar: >-
+    أنا مساعد {hospital_name}. يمكنني المساعدة في الأسئلة الصحية، واختيار التخصص والطبيب
+    المناسبين، والتعرف على فروعنا، وحجز المواعيد أو إلغائها. كيف يمكنني مساعدتك؟

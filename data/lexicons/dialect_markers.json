@@ -1,0 +1,16 @@
+{
+  "_note": "Whole-word dialect markers that should not appear in Modern Standard Arabic output. Markers and text are both passed through normalize_ar before matching. Excluded on purpose because they are also valid MSA or collide after normalization: يعني، حاجة، كذا، زين، جامد، عاد، يبقى، أتعب، زيّ، خالص، آية (=إيه), and 'دي' (part of the hospital name).",
+  "egyptian": [
+    "عايز", "عايزة", "عاوز", "عاوزة", "ازاي", "إزاي", "دلوقتي", "دلوقت", "كده", "كدا",
+    "أوي", "بتاع", "بتاعة", "بتاعتي", "مش", "ليه", "فين", "إمتى", "امتى", "اللي",
+    "عشان", "علشان", "برضه", "برضو", "سخونية", "بيوجعني", "بيوجع", "مفيش", "ماعنديش",
+    "هتحس", "هيبقى", "بتاعك"
+  ],
+  "gulf": [
+    "أبغى", "ابغى", "أبغا", "تبغى", "وش", "شلون", "وايد", "الحين", "ليش", "شنو",
+    "يبيلك", "تبي", "هالشي"
+  ],
+  "levantine": [
+    "شو", "هلق", "هلأ", "كتير", "منيح", "بدي", "بدك", "هيك", "لسه", "ليك", "شي"
+  ]
+}

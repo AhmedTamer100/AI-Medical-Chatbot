@@ -1,0 +1,18 @@
+{
+  "_comment": "Providers and clinics DMS Medical Group does not offer (not in data/hospital/hospital_group.json). A medical answer must never send the patient to one of these; tests check that no term overlaps an offered specialty name or alias.",
+  "en": [
+    "dentist", "dental clinic", "dental surgeon", "orthodontist", "oral surgeon",
+    "physiotherapist", "physical therapist", "chiropractor", "osteopath",
+    "nutritionist", "dietitian", "dietician", "psychologist", "counsellor", "counselor",
+    "optometrist", "optician", "podiatrist", "plastic surgeon", "oncologist",
+    "nephrologist", "rheumatologist", "allergist", "hematologist", "audiologist",
+    "speech therapist"
+  ],
+  "ar": [
+    "طبيب الأسنان", "طبيب أسنان", "عيادة الأسنان", "عيادة أسنان", "طبيب تقويم الأسنان",
+    "جراح الفم", "أخصائي العلاج الطبيعي", "أخصائي علاج طبيعي", "معالج طبيعي",
+    "أخصائي التغذية", "أخصائي تغذية", "أخصائي نفسي", "أخصائي النفس", "طبيب تجميل",
+    "جراح تجميل", "طبيب أورام", "طبيب الأورام", "طبيب الكلى", "طبيب روماتيزم",
+    "أخصائي البصريات", "طبيب الحساسية", "أخصائي السمعيات"
+  ]
+}

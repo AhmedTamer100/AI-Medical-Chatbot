@@ -1,0 +1,646 @@
+{
+  "_note": "Symptom or disease words → specialty IDs (primary first), used by the action path when a user asks for doctors or a booking by symptom (\"عايز دكاترة كحة\"). Terms and text are compared after the resolver's clean(): lowercase, normalize_ar, punctuation removed, a leading ال dropped, and a single attached و/ف/ب/ل allowed. Terms match whole words; when several terms overlap, the longest wins. Several symptoms → their specialties in the order they appear, at most 2. A child term together with a symptom puts PED first. No hit → retrieval over the medical KB decides. Generated with AI and validated by scripts (tests check every ID exists). Rules with two specialties carry `hints` (when to choose each, EN + AR); both doctor groups are shown with their hint so the user decides. A `severity_terms` word outside the symptom phrase itself (\"high blood pressure\" is not severe) marks the first specialty as recommended; words pointing to the second one directly (throat with a cough) mark the second. `child_terms` (a nephew or niece too: users ask for relatives) and `pregnancy_terms` also pick the fallback specialty when nothing else matches: PED, OBGYN, else IM.",
+  "child_terms": {
+    "ar": [
+      "طفل",
+      "طفلي",
+      "طفلة",
+      "طفلتي",
+      "عيالي",
+      "رضيع",
+      "رضيعي",
+      "عيل",
+      "العيل",
+      "اطفالي",
+      "ابن اخي",
+      "ابن اخويا",
+      "ابن اخوي",
+      "ابن اختي",
+      "بنت اخي",
+      "بنت اخويا",
+      "بنت اختي",
+      "حفيدي",
+      "حفيدتي"
+    ],
+    "en": [
+      "child",
+      "my child",
+      "kid",
+      "my kid",
+      "baby",
+      "my baby",
+      "toddler",
+      "infant",
+      "children",
+      "nephew",
+      "my nephew",
+      "niece",
+      "my niece",
+      "grandson",
+      "granddaughter"
+    ]
+  },
+  "pregnancy_terms": {
+    "en": [
+      "pregnant",
+      "pregnancy",
+      "expecting a baby"
+    ],
+    "ar": [
+      "حامل",
+      "الحمل",
+      "حمل",
+      "حبلى"
+    ]
+  },
+  "severity_terms": {
+    "en": [
+      "severe",
+      "severely",
+      "high",
+      "intense",
+      "persistent",
+      "constant",
+      "chronic",
+      "terrible",
+      "very bad",
+      "really bad",
+      "strong",
+      "won't stop",
+      "wont stop"
+    ],
+    "ar": [
+      "شديد",
+      "شديدة",
+      "جامد",
+      "جامدة",
+      "مستمر",
+      "مستمرة",
+      "مزمن",
+      "مزمنة",
+      "قوي",
+      "قوية",
+      "حاد",
+      "حادة",
+      "عالي",
+      "عالية",
+      "مش راضية تروح",
+      "مش بتروح"
+    ]
+  },
+  "rules": [
+    {
+      "specialties": [
+        "CARD",
+        "PULM"
+      ],
+      "ar": [
+        "الم في الصدر",
+        "ألم في صدري",
+        "وجع في صدري",
+        "وجع في الصدر",
+        "صدري بيوجعني",
+        "صدري يوجعني",
+        "ضيق في الصدر"
+      ],
+      "en": [
+        "chest pain",
+        "pain in my chest",
+        "chest hurts",
+        "chest tightness"
+      ],
+      "hints": {
+        "CARD": {
+          "en": "chest pain with exertion, palpitations or a heart history",
+          "ar": "ألم في الصدر مع المجهود أو خفقان أو تاريخ لأمراض القلب"
+        },
+        "PULM": {
+          "en": "chest pain with cough, breathing or shortness of breath",
+          "ar": "ألم في الصدر مع كحة أو عند التنفس أو مع ضيق في التنفس"
+        }
+      }
+    },
+    {
+      "specialties": [
+        "PULM",
+        "ENT"
+      ],
+      "ar": [
+        "كحة",
+        "كحه",
+        "كحه ناشفة",
+        "سعال",
+        "بكح",
+        "يكح",
+        "تكح",
+        "كح",
+        "بسعل",
+        "يسعل",
+        "صدر",
+        "صدري",
+        "بلغم",
+        "ربو",
+        "أزمة صدرية",
+        "حساسية صدر",
+        "نهجان",
+        "كتمة",
+        "رئة",
+        "الرئة",
+        "صفير"
+      ],
+      "en": [
+        "cough",
+        "coughing",
+        "coughs",
+        "chest",
+        "lung",
+        "lungs",
+        "asthma",
+        "wheezing",
+        "wheeze",
+        "phlegm",
+        "bronchitis",
+        "breathing problems"
+      ],
+      "hints": {
+        "PULM": {
+          "en": "severe or persistent cough, or with shortness of breath",
+          "ar": "كحة شديدة أو مستمرة أو مع ضيق في التنفس"
+        },
+        "ENT": {
+          "en": "milder cough, or with throat, nose or sinus symptoms",
+          "ar": "كحة أخف أو مع أعراض في الحلق أو الأنف أو الجيوب الأنفية"
+        }
+      }
+    },
+    {
+      "specialties": [
+        "CARD"
+      ],
+      "ar": [
+        "قلب",
+        "قلبي",
+        "القلب",
+        "أمراض القلب",
+        "مرض القلب",
+        "خفقان",
+        "دقات القلب",
+        "ضربات القلب",
+        "شرايين"
+      ],
+      "en": [
+        "heart",
+        "heart disease",
+        "heart problem",
+        "palpitations",
+        "heartbeat",
+        "cardiac",
+        "arrhythmia"
+      ]
+    },
+    {
+      "specialties": [
+        "CARD",
+        "IM"
+      ],
+      "ar": [
+        "ضغط",
+        "الضغط",
+        "ضغط الدم",
+        "ضغطي",
+        "ضغط عالي",
+        "الضغط العالي"
+      ],
+      "en": [
+        "blood pressure",
+        "hypertension",
+        "high blood pressure"
+      ],
+      "hints": {
+        "CARD": {
+          "en": "readings that stay high, or with chest pain or a heart history",
+          "ar": "قراءات مرتفعة باستمرار أو مع ألم في الصدر أو تاريخ لأمراض القلب"
+        },
+        "IM": {
+          "en": "routine follow-up, a first check or mildly raised readings",
+          "ar": "متابعة دورية أو فحص أول أو قراءات مرتفعة قليلًا"
+        }
+      }
+    },
+    {
+      "specialties": [
+        "ENDO"
+      ],
+      "ar": [
+        "سكر",
+        "السكر",
+        "سكري",
+        "السكري",
+        "مرض السكر",
+        "الغدة",
+        "غدة",
+        "الغدة الدرقية",
+        "هرمونات",
+        "سمنة"
+      ],
+      "en": [
+        "diabetes",
+        "diabetic",
+        "blood sugar",
+        "sugar",
+        "thyroid",
+        "hormones",
+        "hormonal",
+        "obesity"
+      ]
+    },
+    {
+      "specialties": [
+        "DERM"
+      ],
+      "ar": [
+        "جلد",
+        "جلدي",
+        "الجلد",
+        "حساسية جلد",
+        "حساسية الجلد",
+        "حساسية جلدية",
+        "طفح",
+        "طفح جلدي",
+        "حكة",
+        "هرش",
+        "أكزيما",
+        "إكزيما",
+        "حب الشباب",
+        "حبوب",
+        "بهاق",
+        "صدفية",
+        "تساقط الشعر"
+      ],
+      "en": [
+        "skin",
+        "rash",
+        "rashes",
+        "itching",
+        "itchy",
+        "eczema",
+        "acne",
+        "psoriasis",
+        "hair loss",
+        "skin allergy"
+      ]
+    },
+    {
+      "specialties": [
+        "ORTHO"
+      ],
+      "ar": [
+        "عظام",
+        "العظام",
+        "عظم",
+        "ركبة",
+        "ركبتي",
+        "ركبه",
+        "ضهر",
+        "ضهري",
+        "ظهر",
+        "ظهري",
+        "ألم الظهر",
+        "وجع ضهر",
+        "مفاصل",
+        "مفصل",
+        "كتف",
+        "كتفي",
+        "رقبة",
+        "رقبتي",
+        "كسر",
+        "اتكسرت",
+        "اتكسر",
+        "انكسرت",
+        "انكسر",
+        "مكسورة",
+        "مكسور",
+        "كسر في اليد",
+        "كسر في الذراع",
+        "كسر في الرجل",
+        "ايده اتكسرت",
+        "يده مكسورة",
+        "التواء",
+        "غضروف",
+        "ديسك",
+        "خشونة"
+      ],
+      "en": [
+        "bone",
+        "bones",
+        "knee",
+        "knees",
+        "back pain",
+        "lower back",
+        "joint",
+        "joints",
+        "shoulder",
+        "neck pain",
+        "fracture",
+        "fractured",
+        "broken arm",
+        "broken hand",
+        "broken wrist",
+        "broken leg",
+        "broken ankle",
+        "broken bone",
+        "sprain",
+        "arthritis",
+        "spine"
+      ]
+    },
+    {
+      "specialties": [
+        "GI"
+      ],
+      "ar": [
+        "معدة",
+        "معدتي",
+        "المعدة",
+        "بطن",
+        "بطني",
+        "البطن",
+        "مغص",
+        "قولون",
+        "القولون",
+        "إسهال",
+        "اسهال",
+        "امساك",
+        "إمساك",
+        "حموضة",
+        "حرقة",
+        "حرقان في المعدة",
+        "انتفاخ",
+        "ترجيع",
+        "قيء",
+        "كبد",
+        "الكبد",
+        "بواسير"
+      ],
+      "en": [
+        "stomach",
+        "abdominal",
+        "abdomen",
+        "belly",
+        "colon",
+        "ibs",
+        "diarrhea",
+        "diarrhoea",
+        "constipation",
+        "heartburn",
+        "acid reflux",
+        "reflux",
+        "bloating",
+        "vomiting",
+        "liver",
+        "hemorrhoids"
+      ]
+    },
+    {
+      "specialties": [
+        "ENT"
+      ],
+      "ar": [
+        "زور",
+        "زوري",
+        "الزور",
+        "حلق",
+        "حلقي",
+        "الحلق",
+        "لوز",
+        "اللوز",
+        "لوزتين",
+        "التهاب اللوز",
+        "أنف",
+        "انفي",
+        "مناخير",
+        "أذن",
+        "أذني",
+        "ودن",
+        "وداني",
+        "ودني",
+        "جيوب",
+        "الجيوب الأنفية",
+        "جيوب انفية",
+        "طنين",
+        "بحة",
+        "زكام"
+      ],
+      "en": [
+        "throat",
+        "sore throat",
+        "tonsils",
+        "tonsillitis",
+        "ear",
+        "ears",
+        "earache",
+        "nose",
+        "sinus",
+        "sinusitis",
+        "sinuses",
+        "tinnitus",
+        "hoarseness",
+        "runny nose"
+      ]
+    },
+    {
+      "specialties": [
+        "OPH"
+      ],
+      "ar": [
+        "عيون",
+        "العيون",
+        "عيني",
+        "عينيا",
+        "عينه",
+        "نظر",
+        "النظر",
+        "نظري",
+        "رمد",
+        "زغللة",
+        "مية بيضا",
+        "مياه بيضاء",
+        "جلوكوما"
+      ],
+      "en": [
+        "eye",
+        "eyes",
+        "vision",
+        "eyesight",
+        "blurry vision",
+        "pink eye",
+        "cataract",
+        "glaucoma"
+      ]
+    },
+    {
+      "specialties": [
+        "URO"
+      ],
+      "ar": [
+        "كلى",
+        "الكلى",
+        "كلية",
+        "حصوة",
+        "حصوات",
+        "حصوة الكلى",
+        "حرقان بول",
+        "حرقان في البول",
+        "حرقة في البول",
+        "بول",
+        "البول",
+        "مثانة",
+        "المثانة",
+        "بروستاتا"
+      ],
+      "en": [
+        "kidney",
+        "kidneys",
+        "kidney stone",
+        "urine",
+        "urinary",
+        "urination",
+        "bladder",
+        "prostate",
+        "uti"
+      ]
+    },
+    {
+      "specialties": [
+        "OBGYN"
+      ],
+      "ar": [
+        "حمل",
+        "حامل",
+        "الحمل",
+        "دورة",
+        "الدورة",
+        "الدورة الشهرية",
+        "دورتي",
+        "رحم",
+        "تكيس",
+        "ولادة",
+        "متابعة حمل"
+      ],
+      "en": [
+        "pregnant",
+        "pregnancy",
+        "period",
+        "periods",
+        "menstrual",
+        "uterus",
+        "pcos",
+        "gynecological"
+      ]
+    },
+    {
+      "specialties": [
+        "PSY"
+      ],
+      "ar": [
+        "نفسي",
+        "نفسية",
+        "حالتي النفسية",
+        "قلق",
+        "اكتئاب",
+        "إكتئاب",
+        "أرق",
+        "ارق",
+        "توتر",
+        "مش بنام",
+        "نوبات هلع",
+        "وسواس"
+      ],
+      "en": [
+        "anxiety",
+        "anxious",
+        "depression",
+        "depressed",
+        "insomnia",
+        "stress",
+        "panic attacks",
+        "ocd",
+        "mental health"
+      ]
+    },
+    {
+      "specialties": [
+        "NEURO",
+        "IM"
+      ],
+      "ar": [
+        "صداع",
+        "صداع نصفي",
+        "شقيقة",
+        "دوخة",
+        "دوار",
+        "تنميل",
+        "صرع",
+        "تشنجات",
+        "أعصاب",
+        "اعصابي"
+      ],
+      "en": [
+        "headache",
+        "headaches",
+        "migraine",
+        "dizziness",
+        "dizzy",
+        "vertigo",
+        "numbness",
+        "tingling",
+        "epilepsy",
+        "seizures"
+      ],
+      "hints": {
+        "NEURO": {
+          "en": "severe, frequent or migraine-type headaches, or with numbness or vision changes",
+          "ar": "صداع شديد أو متكرر أو نصفي أو مع تنميل أو تغير في النظر"
+        },
+        "IM": {
+          "en": "occasional headache, or with a cold, fever or tiredness",
+          "ar": "صداع عابر أو مع زكام أو حرارة أو إرهاق"
+        }
+      }
+    },
+    {
+      "specialties": [
+        "IM"
+      ],
+      "ar": [
+        "سخونية",
+        "سخونة",
+        "سخن",
+        "سخنة",
+        "حرارة",
+        "حرارته",
+        "حمى",
+        "برد",
+        "دور برد",
+        "انفلونزا",
+        "إنفلونزا",
+        "تعب",
+        "إرهاق",
+        "ارهاق",
+        "أنيميا",
+        "فقر دم"
+      ],
+      "en": [
+        "fever",
+        "flu",
+        "influenza",
+        "cold",
+        "fatigue",
+        "tired",
+        "tiredness",
+        "anemia",
+        "weakness"
+      ]
+    }
+  ]
+}

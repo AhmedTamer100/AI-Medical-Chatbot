@@ -1,0 +1,45 @@
+_note: 'Checkpoint 8c: the user''s live chat (logs/audit.jsonl, session 353987ff), in order, and the booking
+  confirmation / cancellation flow. Used by tests/integration/test_user_chat_8c.py (fake LLM) and scripts/replay_chat.py
+  (live).'
+chat:
+- hi
+- عايز احجز عند دكتور قلب شاطر
+- القاهرة
+- احجز مع د. محمد عبد العزيز
+- طب لو ابن اخويا عنده مرض مناعي المفروض اروح لمين
+- طب أنا دلوقتي عندي، عندي كحة شديدة، وأنا إيه عايز أحجز عند دكتور عشان أعالج مرض الكحة الشديدة دي في
+  السعودية، أحجز مع مين؟
+- مفيش فرع في جدة ؟
+- قصدي مفيش دكتور صدرية في جدة
+- طب عندكم دكاترة لعلاج مرض السرطان
+- طب ايه كل الاقسام المتاحة في المستشفي
+- اديني ليست بكل المتاح في القاهرة
+- ايه الاقسام المتاحة في القاهرة
+- مين دكاترة المسالك البولية المتاحة
+- طب ممكن تقولي اسعار ال alpha romeo كام
+- check all the doctors in Egypt
+- no i mean all the doctors for all the diseases
+- neurology in egypt
+- can you book for me Dr Ehab Salem ?
+- i need to book with Dr ahmed
+- i need to book with DR SARA
+- i need to cancel the Dr Ahmed El-Sayed
+- what's your name ?
+- how is dms
+- who is DMS ?
+- i need to go for an emergency case
+- Can I know who are the doctors that are available for cough diseases?
+- في دكاترة امراض جلدية في القاهرة ؟
+- في الجيزة طيب
+- i need to order a fried chicken meal
+- can i buy gym stuff
+- في عندكم دكاترة صيدلنيين
+- من هم أطباء طب العيون في فرع الجيزة؟
+- من هم أطباء طب العيون في فرع الجيزة؟
+flow:
+- i need to book with Dr ahmed
+- 'no'
+- i need to book with Dr ahmed
+- 'yes'
+- cancel my appointment with Dr Ahmed El-Sayed
+- 'yes'

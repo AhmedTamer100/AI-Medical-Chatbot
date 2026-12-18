@@ -1,0 +1,25 @@
+{
+  "_note": "Prescription-only medicines that a medical answer must never name. Over-the-counter remedies are handled by the 'ask a pharmacist or doctor' rule instead. English names match as whole words; Arabic names match after normalize_ar.",
+  "en": [
+    "amoxicillin", "augmentin", "azithromycin", "ciprofloxacin", "levofloxacin", "doxycycline",
+    "clarithromycin", "cephalexin", "ceftriaxone", "metronidazole",
+    "prednisolone", "prednisone", "dexamethasone", "hydrocortisone tablets",
+    "tramadol", "codeine", "morphine", "oxycodone", "pregabalin", "gabapentin",
+    "diazepam", "alprazolam", "xanax", "clonazepam", "lorazepam", "zolpidem",
+    "sertraline", "fluoxetine", "escitalopram", "paroxetine", "amitriptyline",
+    "warfarin", "clopidogrel", "metformin", "glibenclamide", "levothyroxine", "carbimazole",
+    "atorvastatin", "rosuvastatin", "amlodipine", "bisoprolol", "lisinopril", "losartan",
+    "isotretinoin", "roaccutane", "finasteride", "sildenafil", "salbutamol", "montelukast",
+    "sumatriptan", "ondansetron", "metoclopramide"
+  ],
+  "ar": [
+    "أموكسيسيلين", "اموكسيسيللين", "أوجمنتين", "أوغمنتين", "أزيثرومايسين", "سيبروفلوكساسين",
+    "دوكسيسيكلين", "ميترونيدازول", "فلاجيل", "بريدنيزولون", "بريدنيزون", "ديكساميثازون",
+    "ترامادول", "كودايين", "كودين", "مورفين", "بريجابالين", "جابابنتين", "ديازيبام", "زاناكس",
+    "ألبرازولام", "كلونازيبام", "سيرترالين", "فلوكستين", "فلوكسيتين", "إسيتالوبرام",
+    "وارفارين", "كلوبيدوجريل", "بلافيكس", "ميتفورمين", "جلوكوفاج", "ليفوثيروكسين", "ثيروكسين",
+    "كاربيمازول", "أتورفاستاتين", "روسوفاستاتين", "أملوديبين", "بيسوبرولول", "لوسارتان",
+    "إيزوتريتينوين", "روكتان", "فيناسترايد", "سيلدينافيل", "سالبوتامول", "فنتولين",
+    "مونتيلوكاست", "سوماتريبتان", "أوندانسيترون", "ميتوكلوبراميد"
+  ]
+}

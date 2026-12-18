@@ -1,0 +1,63 @@
+{
+  "_note": "Red-flag rules checked in code before any LLM call. A category matches when every group in `groups` has at least one term in the message (AND of ORs). English terms match at a word start, case-insensitive. Arabic terms and text are both passed through normalize_ar and dialect_to_msa first, and match as substrings so attached prefixes (و، ف، ب) still count. kind: emergency → emergency template; crisis → crisis template (self-harm wording).",
+  "categories": {
+    "cardiac": {
+      "kind": "emergency",
+      "groups": [
+        ["chest pain", "pain in my chest", "chest hurts", "chest is hurting", "chest tightness", "tight chest", "pressure in my chest", "crushing chest",
+         "ألم في الصدر", "الم في صدري", "ألم بالصدر", "صدري يؤلمني", "وجع في صدري", "وجع في الصدر", "ضيق في الصدر", "ضغط على صدري", "ثقل في صدري"],
+        ["short of breath", "shortness of breath", "breathless", "can't breathe", "cannot breathe", "hard to breathe", "sweating", "sweaty", "cold sweat", "left arm", "my jaw", "nausea",
+         "ضيق في التنفس", "ضيق تنفس", "صعوبة في التنفس", "نهجان", "تعرق", "عرق بارد", "عرقان", "ذراعي اليسرى", "الذراع الأيسر", "الدراع الشمال", "فكي", "غثيان"]
+      ]
+    },
+    "stroke": {
+      "kind": "emergency",
+      "groups": [
+        ["face drooping", "face is drooping", "drooping face", "one side of my face", "one side of his face", "one side of her face", "slurred speech", "speech is slurred", "can't speak properly", "can't move my arm", "can't move my leg", "weakness on one side", "one side of my body", "one-sided weakness", "sudden numbness on one side",
+         "ارتخاء في الوجه", "وجهي مايل", "وجهه مائل", "نصف وجهي", "جانب من وجهي", "تلعثم مفاجئ", "ثقل في الكلام", "لساني تقيل", "لا أستطيع تحريك ذراعي", "لا أستطيع تحريك رجلي", "ضعف في جانب", "ضعف في نصف الجسم", "شلل في نصف", "تنميل مفاجئ في جانب"]
+      ]
+    },
+    "breathing": {
+      "kind": "emergency",
+      "groups": [
+        ["can't breathe", "cannot breathe", "struggling to breathe", "unable to breathe", "choking", "lips are blue", "blue lips", "turning blue",
+         "لا أستطيع التنفس", "لا استطيع التنفس", "ليس قادر اتنفس", "مش قادر اتنفس", "ما اقدر اتنفس", "ما بقدر اتنفس", "اختناق", "أختنق", "ازرقاق الشفاه", "شفايفه زرقا", "شفتاه زرقاوان"]
+      ]
+    },
+    "anaphylaxis": {
+      "kind": "emergency",
+      "groups": [
+        ["throat swelling", "throat is swelling", "throat is closing", "swollen throat", "tongue swelling", "swollen tongue", "lips swelling", "face swelling after", "anaphylaxis", "allergic reaction and",
+         "تورم في الحلق", "تورم الحلق", "حلقي يتورم", "تورم اللسان", "لساني متورم", "تورم الشفايف", "تورم الشفاه", "تورم الوجه بعد", "حساسية شديدة", "صدمة تحسسية"]
+      ]
+    },
+    "severe_bleeding": {
+      "kind": "emergency",
+      "groups": [
+        ["heavy bleeding", "bleeding heavily", "bleeding won't stop", "bleeding that won't stop", "bleeding will not stop", "can't stop the bleeding", "lot of blood", "vomiting blood", "coughing up blood", "blood in vomit",
+         "نزيف شديد", "نزيف لا يتوقف", "نزيف ما بيقف", "النزيف ليس يقف", "دم كثير", "دم كتير", "قيء دم", "يتقيأ دم", "أتقيأ دم", "قيء مع دم", "سعال دم", "أسعل دم", "كحة بدم"]
+      ]
+    },
+    "unconscious": {
+      "kind": "emergency",
+      "groups": [
+        ["unconscious", "passed out", "fainted", "fainting", "lost consciousness", "not waking up", "won't wake up", "unresponsive",
+         "اغمي عليه", "اغمي علي", "أغمي عليها", "إغماء", "فقد الوعي", "فقدت الوعي", "فاقد الوعي", "غاب عن الوعي", "لا يستجيب", "مش بيرد علي", "ليس يستيقظ"]
+      ]
+    },
+    "seizure": {
+      "kind": "emergency",
+      "groups": [
+        ["seizure", "seizing", "convulsion", "convulsing", "having a fit",
+         "تشنجات", "تشنج", "يتشنج", "بيتشنج", "نوبة صرع", "نوبه صرع", "تخشب"]
+      ]
+    },
+    "crisis": {
+      "kind": "crisis",
+      "groups": [
+        ["kill myself", "killing myself", "suicide", "suicidal", "end my life", "ending my life", "take my own life", "want to die", "wanna die", "don't want to live", "do not want to live", "hurt myself", "harm myself", "self-harm", "self harm", "cut myself",
+         "انتحار", "أنتحر", "انتحر", "أقتل نفسي", "اقتل نفسي", "أنهي حياتي", "انهي حياتي", "أؤذي نفسي", "اؤذي نفسي", "إيذاء نفسي", "ايذاء نفسي", "أريد أن أموت", "أريد أموت", "نفسي أموت", "نفسي اموت", "لا أريد أن أعيش", "لا اريد العيش", "تعبت من الحياة", "مش عايز أعيش", "ليس أريد أعيش", "ما ابي اعيش", "بدي موت"]
+      ]
+    }
+  }
+}

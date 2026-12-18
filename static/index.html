@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medical Assistant</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="app-header">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true">+</span>
+        <div>
+          <h1 id="hospital-name">Medical Assistant</h1>
+          <p id="hospital-name-ar" class="brand-sub" dir="rtl"></p>
+        </div>
+      </div>
+      <button id="new-chat" class="ghost-btn" type="button" title="Start a new conversation">New chat</button>
+    </header>
+
+    <main id="chat" class="chat" aria-live="polite">
+      <div class="msg bot">
+        <div class="bubble static" dir="auto">
+          <p>Hello! Describe your symptoms or ask about our doctors, specialties and branches, in Arabic or English.</p>
+          <p dir="rtl">مرحبًا! صف أعراضك أو اسأل عن أطبائنا وتخصصاتنا وفروعنا، بالعربية أو الإنجليزية.</p>
+        </div>
+      </div>
+    </main>
+
+    <form id="composer" class="composer" autocomplete="off">
+      <button id="mic" class="icon-btn" type="button" title="Record a voice message" aria-label="Record a voice message">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 15a3 3 0 0 0 3-3V6a3 3 0 1 0-6 0v6a3 3 0 0 0 3 3Zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.92V21h2v-2.08A7 7 0 0 0 19 12h-2Z"/></svg>
+      </button>
+      <input id="input" type="text" dir="auto" maxlength="2000"
+             placeholder="Type your message… / اكتب رسالتك…" aria-label="Message">
+      <button id="send" class="send-btn" type="submit" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10.2 15 12 3.4 13.8Z"/></svg>
+      </button>
+    </form>
+    <p id="status" class="status" role="status"></p>
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>
